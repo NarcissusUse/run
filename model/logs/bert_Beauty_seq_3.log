@@ -1,0 +1,1147 @@
+2025-10-22 08:05:00,634 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 1000, 'lr': 0.0001, 'device': 'cuda:3', 'vocab_size': 1025, 'pad_token_id': 0, 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_bert_rqvae.npy', 'log_path': './logs/bert_Beauty_seq_3.log', 'seed': 2025, 'save_path': './ckpt/bert_Beauty_seq_3.pth', 'early_stop': 100, 'topk_list': [5, 10, 20], 'candidate_n': 4, 'log_samples': 3}
+2025-10-22 08:05:01,676 - INFO - #Embedding parameters: 787200
+#Non-embedding parameters: 86041728
+#Total trainable parameters: 86828928
+
+2025-10-22 08:05:06,598 - INFO - Epoch 1/1000
+2025-10-22 08:05:25,077 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 1000, 'lr': 0.0001, 'device': 'cuda:3', 'vocab_size': 1025, 'pad_token_id': 0, 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_bert_rqvae.npy', 'log_path': './logs/bert_Beauty_seq_3.log', 'seed': 2025, 'save_path': './ckpt/bert_Beauty_seq_3.pth', 'early_stop': 100, 'topk_list': [5, 10, 20], 'candidate_n': 4, 'log_samples': 3}
+2025-10-22 08:05:26,134 - INFO - #Embedding parameters: 787200
+#Non-embedding parameters: 86041728
+#Total trainable parameters: 86828928
+
+2025-10-22 08:05:31,148 - INFO - Epoch 1/1000
+2025-10-22 08:06:23,011 - INFO - Training loss: 5.56818431982115
+2025-10-22 08:06:26,798 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:06:26,798 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:06:26,798 - INFO - No improvement. Early stop counter: 1/100
+2025-10-22 08:06:26,798 - INFO - Epoch 2/1000
+2025-10-22 08:07:19,131 - INFO - Training loss: 5.330382203256618
+2025-10-22 08:07:23,040 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:07:23,041 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:07:23,041 - INFO - No improvement. Early stop counter: 2/100
+2025-10-22 08:07:23,041 - INFO - Epoch 3/1000
+2025-10-22 08:08:15,880 - INFO - Training loss: 5.2800817169956655
+2025-10-22 08:08:19,605 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:08:19,605 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:08:19,605 - INFO - No improvement. Early stop counter: 3/100
+2025-10-22 08:08:19,605 - INFO - Epoch 4/1000
+2025-10-22 08:08:55,921 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 1000, 'lr': 0.0001, 'device': 'cuda:3', 'vocab_size': 1025, 'pad_token_id': 0, 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_bert_rqvae.npy', 'log_path': './logs/bert_Beauty_seq_3.log', 'seed': 2025, 'save_path': './ckpt/bert_Beauty_seq_3.pth', 'early_stop': 100, 'topk_list': [5, 10, 20], 'candidate_n': 20, 'log_samples': 3}
+2025-10-22 08:08:56,980 - INFO - #Embedding parameters: 787200
+#Non-embedding parameters: 86041728
+#Total trainable parameters: 86828928
+
+2025-10-22 08:09:01,951 - INFO - Epoch 1/1000
+2025-10-22 08:09:54,580 - INFO - Training loss: 5.612040221358145
+2025-10-22 08:09:58,649 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:09:58,649 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:09:58,649 - INFO - No improvement. Early stop counter: 1/100
+2025-10-22 08:09:58,649 - INFO - Epoch 2/1000
+2025-10-22 08:10:51,401 - INFO - Training loss: 5.33635232168869
+2025-10-22 08:10:55,516 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:10:55,516 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:10:55,516 - INFO - No improvement. Early stop counter: 2/100
+2025-10-22 08:10:55,516 - INFO - Epoch 3/1000
+2025-10-22 08:11:47,728 - INFO - Training loss: 5.278656360157375
+2025-10-22 08:11:51,749 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:11:51,749 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:11:51,749 - INFO - No improvement. Early stop counter: 3/100
+2025-10-22 08:11:51,749 - INFO - Epoch 4/1000
+2025-10-22 08:12:44,197 - INFO - Training loss: 5.238070522606706
+2025-10-22 08:12:48,201 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:12:48,202 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:12:48,202 - INFO - No improvement. Early stop counter: 4/100
+2025-10-22 08:12:48,202 - INFO - Epoch 5/1000
+2025-10-22 08:13:41,108 - INFO - Training loss: 5.176792448459391
+2025-10-22 08:13:45,101 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:13:45,101 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:13:45,101 - INFO - No improvement. Early stop counter: 5/100
+2025-10-22 08:13:45,101 - INFO - Epoch 6/1000
+2025-10-22 08:14:37,584 - INFO - Training loss: 5.1001469169915055
+2025-10-22 08:14:41,692 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:14:41,692 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:14:41,692 - INFO - No improvement. Early stop counter: 6/100
+2025-10-22 08:14:41,692 - INFO - Epoch 7/1000
+2025-10-22 08:15:34,561 - INFO - Training loss: 5.012178815276929
+2025-10-22 08:15:38,639 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:15:38,639 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:15:38,639 - INFO - No improvement. Early stop counter: 7/100
+2025-10-22 08:15:38,639 - INFO - Epoch 8/1000
+2025-10-22 08:16:31,256 - INFO - Training loss: 4.9486736105807
+2025-10-22 08:16:35,315 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:16:35,315 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:16:35,315 - INFO - No improvement. Early stop counter: 8/100
+2025-10-22 08:16:35,315 - INFO - Epoch 9/1000
+2025-10-22 08:17:28,405 - INFO - Training loss: 4.900955509207102
+2025-10-22 08:17:32,429 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:17:32,429 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:17:32,429 - INFO - No improvement. Early stop counter: 9/100
+2025-10-22 08:17:32,429 - INFO - Epoch 10/1000
+2025-10-22 08:18:25,177 - INFO - Training loss: 4.847560901215623
+2025-10-22 08:18:29,198 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:18:29,198 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:18:29,198 - INFO - No improvement. Early stop counter: 10/100
+2025-10-22 08:18:29,198 - INFO - Epoch 11/1000
+2025-10-22 08:19:21,945 - INFO - Training loss: 4.7915634522890915
+2025-10-22 08:19:25,949 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:19:25,949 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:19:25,949 - INFO - No improvement. Early stop counter: 11/100
+2025-10-22 08:19:25,949 - INFO - Epoch 12/1000
+2025-10-22 08:20:18,474 - INFO - Training loss: 4.757906170530692
+2025-10-22 08:20:22,513 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:20:22,513 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:20:22,513 - INFO - No improvement. Early stop counter: 12/100
+2025-10-22 08:20:22,513 - INFO - Epoch 13/1000
+2025-10-22 08:21:15,505 - INFO - Training loss: 4.705584928310118
+2025-10-22 08:21:19,566 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:21:19,566 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:21:19,566 - INFO - No improvement. Early stop counter: 13/100
+2025-10-22 08:21:19,566 - INFO - Epoch 14/1000
+2025-10-22 08:22:12,184 - INFO - Training loss: 4.635993821660899
+2025-10-22 08:22:16,191 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:22:16,192 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:22:16,192 - INFO - No improvement. Early stop counter: 14/100
+2025-10-22 08:22:16,192 - INFO - Epoch 15/1000
+2025-10-22 08:23:09,206 - INFO - Training loss: 4.573316182504153
+2025-10-22 08:23:13,246 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:23:13,246 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:23:13,246 - INFO - No improvement. Early stop counter: 15/100
+2025-10-22 08:23:13,246 - INFO - Epoch 16/1000
+2025-10-22 08:24:05,871 - INFO - Training loss: 4.519058888184958
+2025-10-22 08:24:09,988 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:24:09,988 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:24:09,988 - INFO - No improvement. Early stop counter: 16/100
+2025-10-22 08:24:09,988 - INFO - Epoch 17/1000
+2025-10-22 08:25:02,772 - INFO - Training loss: 4.458883112369303
+2025-10-22 08:25:06,835 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:25:06,835 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:25:06,835 - INFO - No improvement. Early stop counter: 17/100
+2025-10-22 08:25:06,835 - INFO - Epoch 18/1000
+2025-10-22 08:25:58,998 - INFO - Training loss: 4.387667631969771
+2025-10-22 08:26:03,058 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:26:03,058 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:26:03,058 - INFO - No improvement. Early stop counter: 18/100
+2025-10-22 08:26:03,058 - INFO - Epoch 19/1000
+2025-10-22 08:26:55,557 - INFO - Training loss: 4.301087797687041
+2025-10-22 08:26:59,639 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:26:59,639 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:26:59,639 - INFO - No improvement. Early stop counter: 19/100
+2025-10-22 08:26:59,639 - INFO - Epoch 20/1000
+2025-10-22 08:27:52,384 - INFO - Training loss: 4.164103519983132
+2025-10-22 08:27:56,489 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:27:56,489 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:27:56,489 - INFO - No improvement. Early stop counter: 20/100
+2025-10-22 08:27:56,490 - INFO - Epoch 21/1000
+2025-10-22 08:28:49,200 - INFO - Training loss: 3.9873736916973606
+2025-10-22 08:28:53,278 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:28:53,278 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:28:53,278 - INFO - No improvement. Early stop counter: 21/100
+2025-10-22 08:28:53,278 - INFO - Epoch 22/1000
+2025-10-22 08:29:46,191 - INFO - Training loss: 3.8363487254307924
+2025-10-22 08:29:50,253 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:29:50,253 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:29:50,254 - INFO - No improvement. Early stop counter: 22/100
+2025-10-22 08:29:50,254 - INFO - Epoch 23/1000
+2025-10-22 08:30:42,922 - INFO - Training loss: 3.7232529584255962
+2025-10-22 08:30:46,966 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:30:46,966 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:30:46,966 - INFO - No improvement. Early stop counter: 23/100
+2025-10-22 08:30:46,966 - INFO - Epoch 24/1000
+2025-10-22 08:31:40,064 - INFO - Training loss: 3.661148160529536
+2025-10-22 08:31:44,143 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:31:44,143 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:31:44,143 - INFO - No improvement. Early stop counter: 24/100
+2025-10-22 08:31:44,143 - INFO - Epoch 25/1000
+2025-10-22 08:32:36,987 - INFO - Training loss: 3.6160380187647303
+2025-10-22 08:32:41,064 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:32:41,064 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:32:41,064 - INFO - No improvement. Early stop counter: 25/100
+2025-10-22 08:32:41,064 - INFO - Epoch 26/1000
+2025-10-22 08:33:34,064 - INFO - Training loss: 3.5822155835242246
+2025-10-22 08:33:38,183 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:33:38,183 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:33:38,183 - INFO - No improvement. Early stop counter: 26/100
+2025-10-22 08:33:38,183 - INFO - Epoch 27/1000
+2025-10-22 08:34:30,816 - INFO - Training loss: 3.5536887992027753
+2025-10-22 08:34:34,863 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:34:34,863 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:34:34,863 - INFO - No improvement. Early stop counter: 27/100
+2025-10-22 08:34:34,863 - INFO - Epoch 28/1000
+2025-10-22 08:35:27,995 - INFO - Training loss: 3.5310601495497718
+2025-10-22 08:35:32,066 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:35:32,066 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:35:32,066 - INFO - No improvement. Early stop counter: 28/100
+2025-10-22 08:35:32,067 - INFO - Epoch 29/1000
+2025-10-22 08:36:24,858 - INFO - Training loss: 3.502977994567189
+2025-10-22 08:36:29,003 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:36:29,003 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:36:29,003 - INFO - No improvement. Early stop counter: 29/100
+2025-10-22 08:36:29,003 - INFO - Epoch 30/1000
+2025-10-22 08:37:21,918 - INFO - Training loss: 3.482524263126224
+2025-10-22 08:37:25,952 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:37:25,952 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:37:25,952 - INFO - No improvement. Early stop counter: 30/100
+2025-10-22 08:37:25,953 - INFO - Epoch 31/1000
+2025-10-22 08:38:18,855 - INFO - Training loss: 3.460921352802042
+2025-10-22 08:38:23,029 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:38:23,029 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:38:23,029 - INFO - No improvement. Early stop counter: 31/100
+2025-10-22 08:38:23,029 - INFO - Epoch 32/1000
+2025-10-22 08:39:15,812 - INFO - Training loss: 3.450138247878858
+2025-10-22 08:39:19,865 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:39:19,865 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:39:19,865 - INFO - No improvement. Early stop counter: 32/100
+2025-10-22 08:39:19,865 - INFO - Epoch 33/1000
+2025-10-22 08:40:12,734 - INFO - Training loss: 3.428102819613238
+2025-10-22 08:40:16,773 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:40:16,773 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:40:16,773 - INFO - No improvement. Early stop counter: 33/100
+2025-10-22 08:40:16,773 - INFO - Epoch 34/1000
+2025-10-22 08:41:09,086 - INFO - Training loss: 3.414742095510387
+2025-10-22 08:41:13,106 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:41:13,106 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:41:13,106 - INFO - No improvement. Early stop counter: 34/100
+2025-10-22 08:41:13,106 - INFO - Epoch 35/1000
+2025-10-22 08:42:05,315 - INFO - Training loss: 3.3971001555799774
+2025-10-22 08:42:09,398 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:42:09,398 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:42:09,398 - INFO - No improvement. Early stop counter: 35/100
+2025-10-22 08:42:09,398 - INFO - Epoch 36/1000
+2025-10-22 08:43:01,747 - INFO - Training loss: 3.3818832456066623
+2025-10-22 08:43:05,775 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:43:05,775 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:43:05,775 - INFO - No improvement. Early stop counter: 36/100
+2025-10-22 08:43:05,775 - INFO - Epoch 37/1000
+2025-10-22 08:43:58,717 - INFO - Training loss: 3.3669546716040073
+2025-10-22 08:44:02,852 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:44:02,852 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:44:02,852 - INFO - No improvement. Early stop counter: 37/100
+2025-10-22 08:44:02,852 - INFO - Epoch 38/1000
+2025-10-22 08:44:55,508 - INFO - Training loss: 3.3518700612989885
+2025-10-22 08:44:59,600 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:44:59,600 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:44:59,600 - INFO - No improvement. Early stop counter: 38/100
+2025-10-22 08:44:59,600 - INFO - Epoch 39/1000
+2025-10-22 08:45:52,032 - INFO - Training loss: 3.344614309971559
+2025-10-22 08:45:56,103 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:45:56,103 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:45:56,103 - INFO - No improvement. Early stop counter: 39/100
+2025-10-22 08:45:56,103 - INFO - Epoch 40/1000
+2025-10-22 08:46:49,199 - INFO - Training loss: 3.328870500266219
+2025-10-22 08:46:53,359 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:46:53,359 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:46:53,359 - INFO - No improvement. Early stop counter: 40/100
+2025-10-22 08:46:53,359 - INFO - Epoch 41/1000
+2025-10-22 08:47:46,106 - INFO - Training loss: 3.3125410932402373
+2025-10-22 08:47:50,146 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:47:50,146 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:47:50,146 - INFO - No improvement. Early stop counter: 41/100
+2025-10-22 08:47:50,146 - INFO - Epoch 42/1000
+2025-10-22 08:48:43,101 - INFO - Training loss: 3.298084850417835
+2025-10-22 08:48:47,142 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:48:47,142 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:48:47,142 - INFO - No improvement. Early stop counter: 42/100
+2025-10-22 08:48:47,142 - INFO - Epoch 43/1000
+2025-10-22 08:49:39,878 - INFO - Training loss: 3.290633457333016
+2025-10-22 08:49:43,862 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:49:43,862 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:49:43,862 - INFO - No improvement. Early stop counter: 43/100
+2025-10-22 08:49:43,862 - INFO - Epoch 44/1000
+2025-10-22 08:50:36,946 - INFO - Training loss: 3.2752628472930225
+2025-10-22 08:50:41,061 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:50:41,061 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:50:41,061 - INFO - No improvement. Early stop counter: 44/100
+2025-10-22 08:50:41,061 - INFO - Epoch 45/1000
+2025-10-22 08:51:33,783 - INFO - Training loss: 3.2633456264794205
+2025-10-22 08:51:37,776 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:51:37,776 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:51:37,776 - INFO - No improvement. Early stop counter: 45/100
+2025-10-22 08:51:37,776 - INFO - Epoch 46/1000
+2025-10-22 08:52:30,777 - INFO - Training loss: 3.2564370578893738
+2025-10-22 08:52:34,825 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:52:34,826 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:52:34,826 - INFO - No improvement. Early stop counter: 46/100
+2025-10-22 08:52:34,826 - INFO - Epoch 47/1000
+2025-10-22 08:53:27,606 - INFO - Training loss: 3.2373063883967905
+2025-10-22 08:53:31,694 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:53:31,694 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:53:31,694 - INFO - No improvement. Early stop counter: 47/100
+2025-10-22 08:53:31,694 - INFO - Epoch 48/1000
+2025-10-22 08:54:24,522 - INFO - Training loss: 3.225342711922843
+2025-10-22 08:54:28,553 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:54:28,553 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:54:28,553 - INFO - No improvement. Early stop counter: 48/100
+2025-10-22 08:54:28,553 - INFO - Epoch 49/1000
+2025-10-22 08:55:20,944 - INFO - Training loss: 3.2122541512856935
+2025-10-22 08:55:25,057 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:55:25,057 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:55:25,057 - INFO - No improvement. Early stop counter: 49/100
+2025-10-22 08:55:25,057 - INFO - Epoch 50/1000
+2025-10-22 08:56:17,799 - INFO - Training loss: 3.2017632902667508
+2025-10-22 08:56:21,886 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:56:21,886 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:56:21,887 - INFO - No improvement. Early stop counter: 50/100
+2025-10-22 08:56:21,887 - INFO - Epoch 51/1000
+2025-10-22 08:57:14,463 - INFO - Training loss: 3.1883936647596305
+2025-10-22 08:57:18,537 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:57:18,537 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:57:18,537 - INFO - No improvement. Early stop counter: 51/100
+2025-10-22 08:57:18,537 - INFO - Epoch 52/1000
+2025-10-22 08:58:11,078 - INFO - Training loss: 3.1846413146184145
+2025-10-22 08:58:15,146 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:58:15,147 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:58:15,147 - INFO - No improvement. Early stop counter: 52/100
+2025-10-22 08:58:15,147 - INFO - Epoch 53/1000
+2025-10-22 08:59:07,856 - INFO - Training loss: 3.166751592518897
+2025-10-22 08:59:11,930 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 08:59:11,930 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 08:59:11,930 - INFO - No improvement. Early stop counter: 53/100
+2025-10-22 08:59:11,930 - INFO - Epoch 54/1000
+2025-10-22 09:00:04,791 - INFO - Training loss: 3.153816713301163
+2025-10-22 09:00:08,846 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:00:08,846 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:00:08,846 - INFO - No improvement. Early stop counter: 54/100
+2025-10-22 09:00:08,846 - INFO - Epoch 55/1000
+2025-10-22 09:01:01,535 - INFO - Training loss: 3.143977987033695
+2025-10-22 09:01:05,597 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:01:05,597 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:01:05,597 - INFO - No improvement. Early stop counter: 55/100
+2025-10-22 09:01:05,597 - INFO - Epoch 56/1000
+2025-10-22 09:01:58,549 - INFO - Training loss: 3.132851406182657
+2025-10-22 09:02:02,668 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:02:02,668 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:02:02,668 - INFO - No improvement. Early stop counter: 56/100
+2025-10-22 09:02:02,668 - INFO - Epoch 57/1000
+2025-10-22 09:02:55,195 - INFO - Training loss: 3.1330977072262898
+2025-10-22 09:02:59,281 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:02:59,281 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:02:59,281 - INFO - No improvement. Early stop counter: 57/100
+2025-10-22 09:02:59,281 - INFO - Epoch 58/1000
+2025-10-22 09:03:52,219 - INFO - Training loss: 3.1135264641745795
+2025-10-22 09:03:56,335 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:03:56,335 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:03:56,335 - INFO - No improvement. Early stop counter: 58/100
+2025-10-22 09:03:56,335 - INFO - Epoch 59/1000
+2025-10-22 09:04:49,126 - INFO - Training loss: 3.0999918943010893
+2025-10-22 09:04:53,233 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:04:53,233 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:04:53,233 - INFO - No improvement. Early stop counter: 59/100
+2025-10-22 09:04:53,233 - INFO - Epoch 60/1000
+2025-10-22 09:05:45,812 - INFO - Training loss: 3.086195823200588
+2025-10-22 09:05:49,879 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:05:49,879 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:05:49,879 - INFO - No improvement. Early stop counter: 60/100
+2025-10-22 09:05:49,879 - INFO - Epoch 61/1000
+2025-10-22 09:06:42,276 - INFO - Training loss: 3.079675304157108
+2025-10-22 09:06:46,312 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:06:46,312 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:06:46,312 - INFO - No improvement. Early stop counter: 61/100
+2025-10-22 09:06:46,312 - INFO - Epoch 62/1000
+2025-10-22 09:07:39,107 - INFO - Training loss: 3.070731087103902
+2025-10-22 09:07:43,178 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:07:43,178 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:07:43,178 - INFO - No improvement. Early stop counter: 62/100
+2025-10-22 09:07:43,178 - INFO - Epoch 63/1000
+2025-10-22 09:08:35,586 - INFO - Training loss: 3.057558059692383
+2025-10-22 09:08:39,589 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:08:39,590 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:08:39,590 - INFO - No improvement. Early stop counter: 63/100
+2025-10-22 09:08:39,590 - INFO - Epoch 64/1000
+2025-10-22 09:09:31,925 - INFO - Training loss: 3.048071981142353
+2025-10-22 09:09:35,939 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:09:35,939 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:09:35,940 - INFO - No improvement. Early stop counter: 64/100
+2025-10-22 09:09:35,940 - INFO - Epoch 65/1000
+2025-10-22 09:10:28,842 - INFO - Training loss: 3.0374628884832284
+2025-10-22 09:10:32,874 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:10:32,874 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:10:32,874 - INFO - No improvement. Early stop counter: 65/100
+2025-10-22 09:10:32,874 - INFO - Epoch 66/1000
+2025-10-22 09:11:25,464 - INFO - Training loss: 3.0276170882432822
+2025-10-22 09:11:29,515 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:11:29,515 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:11:29,515 - INFO - No improvement. Early stop counter: 66/100
+2025-10-22 09:11:29,515 - INFO - Epoch 67/1000
+2025-10-22 09:12:22,351 - INFO - Training loss: 3.0146636736459573
+2025-10-22 09:12:26,429 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:12:26,429 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:12:26,429 - INFO - No improvement. Early stop counter: 67/100
+2025-10-22 09:12:26,429 - INFO - Epoch 68/1000
+2025-10-22 09:13:18,608 - INFO - Training loss: 3.0056631964678204
+2025-10-22 09:13:22,679 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:13:22,679 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:13:22,679 - INFO - No improvement. Early stop counter: 68/100
+2025-10-22 09:13:22,679 - INFO - Epoch 69/1000
+2025-10-22 09:14:14,969 - INFO - Training loss: 2.991365358150205
+2025-10-22 09:14:18,978 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:14:18,978 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:14:18,978 - INFO - No improvement. Early stop counter: 69/100
+2025-10-22 09:14:18,978 - INFO - Epoch 70/1000
+2025-10-22 09:15:11,689 - INFO - Training loss: 2.979945288024135
+2025-10-22 09:15:15,801 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:15:15,801 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:15:15,801 - INFO - No improvement. Early stop counter: 70/100
+2025-10-22 09:15:15,801 - INFO - Epoch 71/1000
+2025-10-22 09:16:08,581 - INFO - Training loss: 2.967322948924656
+2025-10-22 09:16:12,646 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:16:12,646 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:16:12,646 - INFO - No improvement. Early stop counter: 71/100
+2025-10-22 09:16:12,646 - INFO - Epoch 72/1000
+2025-10-22 09:17:05,605 - INFO - Training loss: 2.9621754824782216
+2025-10-22 09:17:09,672 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:17:09,673 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:17:09,673 - INFO - No improvement. Early stop counter: 72/100
+2025-10-22 09:17:09,673 - INFO - Epoch 73/1000
+2025-10-22 09:18:02,840 - INFO - Training loss: 2.95344283860489
+2025-10-22 09:18:06,910 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:18:06,911 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:18:06,911 - INFO - No improvement. Early stop counter: 73/100
+2025-10-22 09:18:06,911 - INFO - Epoch 74/1000
+2025-10-22 09:19:00,217 - INFO - Training loss: 2.9394674141313777
+2025-10-22 09:19:04,295 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:19:04,295 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:19:04,295 - INFO - No improvement. Early stop counter: 74/100
+2025-10-22 09:19:04,295 - INFO - Epoch 75/1000
+2025-10-22 09:19:57,052 - INFO - Training loss: 2.929614077733216
+2025-10-22 09:20:01,125 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:20:01,126 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:20:01,126 - INFO - No improvement. Early stop counter: 75/100
+2025-10-22 09:20:01,126 - INFO - Epoch 76/1000
+2025-10-22 09:20:53,905 - INFO - Training loss: 2.9208983935457367
+2025-10-22 09:20:57,919 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:20:57,919 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:20:57,919 - INFO - No improvement. Early stop counter: 76/100
+2025-10-22 09:20:57,919 - INFO - Epoch 77/1000
+2025-10-22 09:21:50,274 - INFO - Training loss: 2.9097210654999293
+2025-10-22 09:21:54,247 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:21:54,247 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:21:54,248 - INFO - No improvement. Early stop counter: 77/100
+2025-10-22 09:21:54,248 - INFO - Epoch 78/1000
+2025-10-22 09:22:46,740 - INFO - Training loss: 2.899799007277249
+2025-10-22 09:22:50,719 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:22:50,719 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:22:50,720 - INFO - No improvement. Early stop counter: 78/100
+2025-10-22 09:22:50,720 - INFO - Epoch 79/1000
+2025-10-22 09:23:43,602 - INFO - Training loss: 2.887033050952677
+2025-10-22 09:23:47,592 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:23:47,593 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:23:47,593 - INFO - No improvement. Early stop counter: 79/100
+2025-10-22 09:23:47,593 - INFO - Epoch 80/1000
+2025-10-22 09:24:40,074 - INFO - Training loss: 2.8729067794437513
+2025-10-22 09:24:44,125 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:24:44,126 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:24:44,126 - INFO - No improvement. Early stop counter: 80/100
+2025-10-22 09:24:44,126 - INFO - Epoch 81/1000
+2025-10-22 09:25:37,213 - INFO - Training loss: 2.8794868098956914
+2025-10-22 09:25:41,244 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:25:41,244 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:25:41,244 - INFO - No improvement. Early stop counter: 81/100
+2025-10-22 09:25:41,244 - INFO - Epoch 82/1000
+2025-10-22 09:26:33,936 - INFO - Training loss: 2.865008953563328
+2025-10-22 09:26:37,961 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:26:37,961 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:26:37,961 - INFO - No improvement. Early stop counter: 82/100
+2025-10-22 09:26:37,961 - INFO - Epoch 83/1000
+2025-10-22 09:27:30,837 - INFO - Training loss: 2.848086642153436
+2025-10-22 09:27:34,950 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:27:34,950 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:27:34,950 - INFO - No improvement. Early stop counter: 83/100
+2025-10-22 09:27:34,950 - INFO - Epoch 84/1000
+2025-10-22 09:28:28,117 - INFO - Training loss: 2.833128533549815
+2025-10-22 09:28:32,149 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:28:32,149 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:28:32,149 - INFO - No improvement. Early stop counter: 84/100
+2025-10-22 09:28:32,149 - INFO - Epoch 85/1000
+2025-10-22 09:29:24,703 - INFO - Training loss: 2.822142804801131
+2025-10-22 09:29:28,757 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:29:28,758 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:29:28,758 - INFO - No improvement. Early stop counter: 85/100
+2025-10-22 09:29:28,758 - INFO - Epoch 86/1000
+2025-10-22 09:30:21,656 - INFO - Training loss: 2.8110277066683635
+2025-10-22 09:30:25,717 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:30:25,717 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:30:25,717 - INFO - No improvement. Early stop counter: 86/100
+2025-10-22 09:30:25,717 - INFO - Epoch 87/1000
+2025-10-22 09:31:18,278 - INFO - Training loss: 2.80110919941737
+2025-10-22 09:31:22,278 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:31:22,278 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:31:22,278 - INFO - No improvement. Early stop counter: 87/100
+2025-10-22 09:31:22,278 - INFO - Epoch 88/1000
+2025-10-22 09:32:15,030 - INFO - Training loss: 2.793685337684674
+2025-10-22 09:32:19,097 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:32:19,097 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:32:19,097 - INFO - No improvement. Early stop counter: 88/100
+2025-10-22 09:32:19,097 - INFO - Epoch 89/1000
+2025-10-22 09:33:11,274 - INFO - Training loss: 2.7797877615390543
+2025-10-22 09:33:15,271 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:33:15,271 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:33:15,271 - INFO - No improvement. Early stop counter: 89/100
+2025-10-22 09:33:15,271 - INFO - Epoch 90/1000
+2025-10-22 09:34:07,620 - INFO - Training loss: 2.7686968329232498
+2025-10-22 09:34:11,671 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:34:11,671 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:34:11,671 - INFO - No improvement. Early stop counter: 90/100
+2025-10-22 09:34:11,671 - INFO - Epoch 91/1000
+2025-10-22 09:35:04,146 - INFO - Training loss: 2.762093707835874
+2025-10-22 09:35:08,211 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:35:08,211 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:35:08,211 - INFO - No improvement. Early stop counter: 91/100
+2025-10-22 09:35:08,211 - INFO - Epoch 92/1000
+2025-10-22 09:36:01,034 - INFO - Training loss: 2.7523364168305635
+2025-10-22 09:36:05,026 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:36:05,026 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:36:05,026 - INFO - No improvement. Early stop counter: 92/100
+2025-10-22 09:36:05,026 - INFO - Epoch 93/1000
+2025-10-22 09:36:57,563 - INFO - Training loss: 2.7373706801643585
+2025-10-22 09:37:01,595 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:37:01,595 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:37:01,595 - INFO - No improvement. Early stop counter: 93/100
+2025-10-22 09:37:01,595 - INFO - Epoch 94/1000
+2025-10-22 09:37:54,086 - INFO - Training loss: 2.722092977449215
+2025-10-22 09:37:58,116 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:37:58,116 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:37:58,116 - INFO - No improvement. Early stop counter: 94/100
+2025-10-22 09:37:58,116 - INFO - Epoch 95/1000
+2025-10-22 09:38:50,162 - INFO - Training loss: 2.7144072442081386
+2025-10-22 09:38:54,194 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:38:54,194 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:38:54,194 - INFO - No improvement. Early stop counter: 95/100
+2025-10-22 09:38:54,194 - INFO - Epoch 96/1000
+2025-10-22 09:39:46,698 - INFO - Training loss: 2.7016862331155957
+2025-10-22 09:39:50,725 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:39:50,725 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:39:50,725 - INFO - No improvement. Early stop counter: 96/100
+2025-10-22 09:39:50,725 - INFO - Epoch 97/1000
+2025-10-22 09:40:43,458 - INFO - Training loss: 2.695026955791026
+2025-10-22 09:40:47,477 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:40:47,478 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:40:47,478 - INFO - No improvement. Early stop counter: 97/100
+2025-10-22 09:40:47,478 - INFO - Epoch 98/1000
+2025-10-22 09:41:40,563 - INFO - Training loss: 2.6826179480419476
+2025-10-22 09:41:44,617 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:41:44,618 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:41:44,618 - INFO - No improvement. Early stop counter: 98/100
+2025-10-22 09:41:44,618 - INFO - Epoch 99/1000
+2025-10-22 09:42:37,840 - INFO - Training loss: 2.673280056628435
+2025-10-22 09:42:41,867 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:42:41,867 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:42:41,867 - INFO - No improvement. Early stop counter: 99/100
+2025-10-22 09:42:41,867 - INFO - Epoch 100/1000
+2025-10-22 09:43:34,392 - INFO - Training loss: 2.6596488646288825
+2025-10-22 09:43:38,383 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 09:43:38,383 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 09:43:38,383 - INFO - No improvement. Early stop counter: 100/100
+2025-10-22 09:43:38,383 - INFO - Early stopping triggered.
+2025-10-22 09:43:38,384 - INFO - No best model was saved during training.
+2025-10-22 10:16:25,647 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 1000, 'lr': 0.0001, 'device': 'cuda:3', 'vocab_size': 1025, 'pad_token_id': 0, 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_bert_rqvae.npy', 'log_path': './logs/bert_Beauty_seq_3.log', 'seed': 2025, 'save_path': './ckpt/bert_Beauty_seq_3.pth', 'early_stop': 100, 'topk_list': [5, 10, 20], 'candidate_n': 20, 'log_samples': 3}
+2025-10-22 10:16:26,676 - INFO - #Embedding parameters: 787200
+#Non-embedding parameters: 86041728
+#Total trainable parameters: 86828928
+
+2025-10-22 10:16:38,369 - INFO - Epoch 1/1000
+2025-10-22 10:17:45,315 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 1000, 'lr': 0.0001, 'device': 'cuda:2', 'vocab_size': 1025, 'pad_token_id': 0, 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_bert_rqvae.npy', 'log_path': './logs/bert_Beauty_seq_3.log', 'seed': 2025, 'save_path': './ckpt/bert_Beauty_seq_3.pth', 'early_stop': 100, 'topk_list': [5, 10, 20], 'candidate_n': 20, 'log_samples': 3}
+2025-10-22 10:17:46,350 - INFO - #Embedding parameters: 787200
+#Non-embedding parameters: 86041728
+#Total trainable parameters: 86828928
+
+2025-10-22 10:17:51,139 - INFO - Epoch 1/1000
+2025-10-22 10:18:42,468 - INFO - Training loss: 5.6457845751799685
+2025-10-22 10:18:46,830 - INFO - Validation Loss: 5.331936712618227
+2025-10-22 10:18:46,831 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:18:46,831 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:18:46,831 - INFO - No improvement. Early stop counter: 1/100
+2025-10-22 10:18:46,831 - INFO - Epoch 2/1000
+2025-10-22 10:19:38,494 - INFO - Training loss: 5.3441170820310795
+2025-10-22 10:19:42,853 - INFO - Validation Loss: 5.2851959422782615
+2025-10-22 10:19:42,853 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:19:42,853 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:19:42,853 - INFO - No improvement. Early stop counter: 2/100
+2025-10-22 10:19:42,853 - INFO - Epoch 3/1000
+2025-10-22 10:20:34,915 - INFO - Training loss: 5.28731102117613
+2025-10-22 10:20:39,247 - INFO - Validation Loss: 5.266978864316587
+2025-10-22 10:20:39,247 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:20:39,247 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:20:39,247 - INFO - No improvement. Early stop counter: 3/100
+2025-10-22 10:20:39,247 - INFO - Epoch 4/1000
+2025-10-22 10:21:31,103 - INFO - Training loss: 5.247536768460407
+2025-10-22 10:21:35,547 - INFO - Validation Loss: 5.249086282871388
+2025-10-22 10:21:35,547 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:21:35,547 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:21:35,547 - INFO - No improvement. Early stop counter: 4/100
+2025-10-22 10:21:35,547 - INFO - Epoch 5/1000
+2025-10-22 10:22:27,236 - INFO - Training loss: 5.201299869814399
+2025-10-22 10:22:31,559 - INFO - Validation Loss: 5.245651121492739
+2025-10-22 10:22:31,559 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:22:31,559 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:22:31,559 - INFO - No improvement. Early stop counter: 5/100
+2025-10-22 10:22:31,559 - INFO - Epoch 6/1000
+2025-10-22 10:23:23,333 - INFO - Training loss: 5.125643402504521
+2025-10-22 10:23:27,746 - INFO - Validation Loss: 5.243508241794728
+2025-10-22 10:23:27,746 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:23:27,746 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:23:27,746 - INFO - No improvement. Early stop counter: 6/100
+2025-10-22 10:23:27,746 - INFO - Epoch 7/1000
+2025-10-22 10:24:19,799 - INFO - Training loss: 5.070588562075653
+2025-10-22 10:24:24,173 - INFO - Validation Loss: 5.238625861980297
+2025-10-22 10:24:24,173 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:24:24,173 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:24:24,173 - INFO - No improvement. Early stop counter: 7/100
+2025-10-22 10:24:24,173 - INFO - Epoch 8/1000
+2025-10-22 10:25:16,114 - INFO - Training loss: 5.03701068569162
+2025-10-22 10:25:20,524 - INFO - Validation Loss: 5.2356814896618875
+2025-10-22 10:25:20,525 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:25:20,525 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:25:20,525 - INFO - No improvement. Early stop counter: 8/100
+2025-10-22 10:25:20,525 - INFO - Epoch 9/1000
+2025-10-22 10:26:12,760 - INFO - Training loss: 5.011271569981921
+2025-10-22 10:26:17,201 - INFO - Validation Loss: 5.237452904383342
+2025-10-22 10:26:17,201 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:26:17,201 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:26:17,201 - INFO - No improvement. Early stop counter: 9/100
+2025-10-22 10:26:17,201 - INFO - Epoch 10/1000
+2025-10-22 10:27:09,266 - INFO - Training loss: 4.981436127390942
+2025-10-22 10:27:13,623 - INFO - Validation Loss: 5.235193967819214
+2025-10-22 10:27:13,623 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:27:13,623 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:27:13,623 - INFO - No improvement. Early stop counter: 10/100
+2025-10-22 10:27:13,623 - INFO - Epoch 11/1000
+2025-10-22 10:28:05,790 - INFO - Training loss: 4.936060050346332
+2025-10-22 10:28:10,169 - INFO - Validation Loss: 5.235885187431618
+2025-10-22 10:28:10,169 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:28:10,169 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:28:10,169 - INFO - No improvement. Early stop counter: 11/100
+2025-10-22 10:28:10,169 - INFO - Epoch 12/1000
+2025-10-22 10:29:02,247 - INFO - Training loss: 4.872214343960724
+2025-10-22 10:29:06,679 - INFO - Validation Loss: 5.234168785589713
+2025-10-22 10:29:06,679 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:29:06,679 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:29:06,679 - INFO - No improvement. Early stop counter: 12/100
+2025-10-22 10:29:06,679 - INFO - Epoch 13/1000
+2025-10-22 10:29:58,648 - INFO - Training loss: 4.807706830221847
+2025-10-22 10:30:03,067 - INFO - Validation Loss: 5.234187682469686
+2025-10-22 10:30:03,067 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:30:03,067 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:30:03,067 - INFO - No improvement. Early stop counter: 13/100
+2025-10-22 10:30:03,067 - INFO - Epoch 14/1000
+2025-10-22 10:30:55,222 - INFO - Training loss: 4.747216110122936
+2025-10-22 10:30:59,652 - INFO - Validation Loss: 5.238826875333433
+2025-10-22 10:30:59,652 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:30:59,652 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:30:59,652 - INFO - No improvement. Early stop counter: 14/100
+2025-10-22 10:30:59,652 - INFO - Epoch 15/1000
+2025-10-22 10:31:51,891 - INFO - Training loss: 4.681375000063934
+2025-10-22 10:31:56,273 - INFO - Validation Loss: 5.235188016185054
+2025-10-22 10:31:56,273 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:31:56,273 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:31:56,273 - INFO - No improvement. Early stop counter: 15/100
+2025-10-22 10:31:56,273 - INFO - Epoch 16/1000
+2025-10-22 10:32:48,310 - INFO - Training loss: 4.572902719401781
+2025-10-22 10:32:52,738 - INFO - Validation Loss: 5.248660378985935
+2025-10-22 10:32:52,738 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:32:52,738 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:32:52,738 - INFO - No improvement. Early stop counter: 16/100
+2025-10-22 10:32:52,738 - INFO - Epoch 17/1000
+2025-10-22 10:33:44,926 - INFO - Training loss: 4.309223262957355
+2025-10-22 10:33:49,467 - INFO - Validation Loss: 5.31854835263005
+2025-10-22 10:33:49,467 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:33:49,467 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:33:49,467 - INFO - No improvement. Early stop counter: 17/100
+2025-10-22 10:33:49,467 - INFO - Epoch 18/1000
+2025-10-22 10:34:41,784 - INFO - Training loss: 4.039624290093363
+2025-10-22 10:34:46,259 - INFO - Validation Loss: 5.369531181123522
+2025-10-22 10:34:46,259 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:34:46,260 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:34:46,260 - INFO - No improvement. Early stop counter: 18/100
+2025-10-22 10:34:46,260 - INFO - Epoch 19/1000
+2025-10-22 10:35:37,903 - INFO - Training loss: 3.92054254515877
+2025-10-22 10:35:42,385 - INFO - Validation Loss: 5.374336436942771
+2025-10-22 10:35:42,385 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:35:42,385 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:35:42,385 - INFO - No improvement. Early stop counter: 19/100
+2025-10-22 10:35:42,385 - INFO - Epoch 20/1000
+2025-10-22 10:36:34,104 - INFO - Training loss: 3.892670623417007
+2025-10-22 10:36:38,561 - INFO - Validation Loss: 5.374478631549412
+2025-10-22 10:36:38,561 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:36:38,561 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:36:38,561 - INFO - No improvement. Early stop counter: 20/100
+2025-10-22 10:36:38,561 - INFO - Epoch 21/1000
+2025-10-22 10:37:30,515 - INFO - Training loss: 3.8786975817973386
+2025-10-22 10:37:34,879 - INFO - Validation Loss: 5.708396108062179
+2025-10-22 10:37:34,879 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:37:34,879 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:37:34,879 - INFO - No improvement. Early stop counter: 21/100
+2025-10-22 10:37:34,879 - INFO - Epoch 22/1000
+2025-10-22 10:38:27,342 - INFO - Training loss: 3.866786252186951
+2025-10-22 10:38:31,726 - INFO - Validation Loss: 5.283064974678887
+2025-10-22 10:38:31,726 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:38:31,726 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:38:31,726 - INFO - No improvement. Early stop counter: 22/100
+2025-10-22 10:38:31,726 - INFO - Epoch 23/1000
+2025-10-22 10:39:23,965 - INFO - Training loss: 3.8603035431334427
+2025-10-22 10:39:28,373 - INFO - Validation Loss: 5.381415614375362
+2025-10-22 10:39:28,373 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:39:28,373 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:39:28,374 - INFO - No improvement. Early stop counter: 23/100
+2025-10-22 10:39:28,374 - INFO - Epoch 24/1000
+2025-10-22 10:40:20,970 - INFO - Training loss: 3.8543804677505067
+2025-10-22 10:40:25,555 - INFO - Validation Loss: 5.447680058302702
+2025-10-22 10:40:25,555 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:40:25,555 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:40:25,555 - INFO - No improvement. Early stop counter: 24/100
+2025-10-22 10:40:25,555 - INFO - Epoch 25/1000
+2025-10-22 10:41:17,691 - INFO - Training loss: 3.8493802147870624
+2025-10-22 10:41:22,150 - INFO - Validation Loss: 5.362276686562432
+2025-10-22 10:41:22,151 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:41:22,151 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:41:22,151 - INFO - No improvement. Early stop counter: 25/100
+2025-10-22 10:41:22,151 - INFO - Epoch 26/1000
+2025-10-22 10:42:14,618 - INFO - Training loss: 3.845154771591698
+2025-10-22 10:42:19,088 - INFO - Validation Loss: 5.356368674172296
+2025-10-22 10:42:19,088 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:42:19,088 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:42:19,088 - INFO - No improvement. Early stop counter: 26/100
+2025-10-22 10:42:19,088 - INFO - Epoch 27/1000
+2025-10-22 10:43:11,355 - INFO - Training loss: 3.841456045651569
+2025-10-22 10:43:15,846 - INFO - Validation Loss: 5.413468016518487
+2025-10-22 10:43:15,846 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:43:15,846 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:43:15,846 - INFO - No improvement. Early stop counter: 27/100
+2025-10-22 10:43:15,846 - INFO - Epoch 28/1000
+2025-10-22 10:44:08,467 - INFO - Training loss: 3.837726933996105
+2025-10-22 10:44:12,942 - INFO - Validation Loss: 5.405034648047553
+2025-10-22 10:44:12,943 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:44:12,943 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:44:12,943 - INFO - No improvement. Early stop counter: 28/100
+2025-10-22 10:44:12,943 - INFO - Epoch 29/1000
+2025-10-22 10:45:05,153 - INFO - Training loss: 3.83450686731818
+2025-10-22 10:45:09,716 - INFO - Validation Loss: 5.46701173429136
+2025-10-22 10:45:09,716 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:45:09,716 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:45:09,716 - INFO - No improvement. Early stop counter: 29/100
+2025-10-22 10:45:09,716 - INFO - Epoch 30/1000
+2025-10-22 10:46:02,359 - INFO - Training loss: 3.8317316777213324
+2025-10-22 10:46:06,759 - INFO - Validation Loss: 5.561389958416974
+2025-10-22 10:46:06,759 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:46:06,759 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:46:06,759 - INFO - No improvement. Early stop counter: 30/100
+2025-10-22 10:46:06,759 - INFO - Epoch 31/1000
+2025-10-22 10:46:59,211 - INFO - Training loss: 3.829658716084571
+2025-10-22 10:47:03,817 - INFO - Validation Loss: 5.283615968845509
+2025-10-22 10:47:03,817 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:47:03,817 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:47:03,817 - INFO - No improvement. Early stop counter: 31/100
+2025-10-22 10:47:03,817 - INFO - Epoch 32/1000
+2025-10-22 10:47:56,237 - INFO - Training loss: 3.8289424294200023
+2025-10-22 10:48:00,660 - INFO - Validation Loss: 5.334119337576407
+2025-10-22 10:48:00,660 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:48:00,660 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:48:00,660 - INFO - No improvement. Early stop counter: 32/100
+2025-10-22 10:48:00,660 - INFO - Epoch 33/1000
+2025-10-22 10:48:52,763 - INFO - Training loss: 3.824078093693909
+2025-10-22 10:48:57,322 - INFO - Validation Loss: 5.496587391252871
+2025-10-22 10:48:57,322 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:48:57,322 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:48:57,322 - INFO - No improvement. Early stop counter: 33/100
+2025-10-22 10:48:57,322 - INFO - Epoch 34/1000
+2025-10-22 10:49:49,953 - INFO - Training loss: 3.8225376632626498
+2025-10-22 10:49:54,274 - INFO - Validation Loss: 5.3743600315517845
+2025-10-22 10:49:54,275 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:49:54,275 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:49:54,275 - INFO - No improvement. Early stop counter: 34/100
+2025-10-22 10:49:54,275 - INFO - Epoch 35/1000
+2025-10-22 10:50:46,295 - INFO - Training loss: 3.821173813089978
+2025-10-22 10:50:50,706 - INFO - Validation Loss: 5.329496763370655
+2025-10-22 10:50:50,706 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:50:50,706 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:50:50,706 - INFO - No improvement. Early stop counter: 35/100
+2025-10-22 10:50:50,706 - INFO - Epoch 36/1000
+2025-10-22 10:51:43,313 - INFO - Training loss: 3.820147041501946
+2025-10-22 10:51:47,783 - INFO - Validation Loss: 5.2939325350302235
+2025-10-22 10:51:47,783 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:51:47,783 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:51:47,783 - INFO - No improvement. Early stop counter: 36/100
+2025-10-22 10:51:47,783 - INFO - Epoch 37/1000
+2025-10-22 10:52:40,081 - INFO - Training loss: 3.8179899167748137
+2025-10-22 10:52:44,521 - INFO - Validation Loss: 5.419808679156834
+2025-10-22 10:52:44,521 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:52:44,521 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:52:44,521 - INFO - No improvement. Early stop counter: 37/100
+2025-10-22 10:52:44,521 - INFO - Epoch 38/1000
+2025-10-22 10:53:37,106 - INFO - Training loss: 3.8158689131283894
+2025-10-22 10:53:41,588 - INFO - Validation Loss: 5.3062644622944015
+2025-10-22 10:53:41,588 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:53:41,588 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:53:41,588 - INFO - No improvement. Early stop counter: 38/100
+2025-10-22 10:53:41,588 - INFO - Epoch 39/1000
+2025-10-22 10:54:33,984 - INFO - Training loss: 3.815025698539265
+2025-10-22 10:54:38,689 - INFO - Validation Loss: 5.314820422066583
+2025-10-22 10:54:38,690 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:54:38,690 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:54:38,690 - INFO - No improvement. Early stop counter: 39/100
+2025-10-22 10:54:38,690 - INFO - Epoch 40/1000
+2025-10-22 10:55:31,416 - INFO - Training loss: 3.814421311437085
+2025-10-22 10:55:35,758 - INFO - Validation Loss: 5.353618074346472
+2025-10-22 10:55:35,759 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:55:35,759 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:55:35,759 - INFO - No improvement. Early stop counter: 40/100
+2025-10-22 10:55:35,759 - INFO - Epoch 41/1000
+2025-10-22 10:56:28,495 - INFO - Training loss: 3.8130056538395376
+2025-10-22 10:56:32,904 - INFO - Validation Loss: 5.33860464449282
+2025-10-22 10:56:32,904 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:56:32,904 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:56:32,904 - INFO - No improvement. Early stop counter: 41/100
+2025-10-22 10:56:32,904 - INFO - Epoch 42/1000
+2025-10-22 10:57:24,952 - INFO - Training loss: 3.810882886694796
+2025-10-22 10:57:29,458 - INFO - Validation Loss: 5.385991502691199
+2025-10-22 10:57:29,458 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:57:29,458 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:57:29,458 - INFO - No improvement. Early stop counter: 42/100
+2025-10-22 10:57:29,458 - INFO - Epoch 43/1000
+2025-10-22 10:58:21,709 - INFO - Training loss: 3.8108347354654493
+2025-10-22 10:58:26,127 - INFO - Validation Loss: 5.576959088996604
+2025-10-22 10:58:26,127 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:58:26,127 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:58:26,127 - INFO - No improvement. Early stop counter: 43/100
+2025-10-22 10:58:26,128 - INFO - Epoch 44/1000
+2025-10-22 10:59:18,668 - INFO - Training loss: 3.8095510072548295
+2025-10-22 10:59:23,050 - INFO - Validation Loss: 5.361101839277479
+2025-10-22 10:59:23,050 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 10:59:23,050 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 10:59:23,050 - INFO - No improvement. Early stop counter: 44/100
+2025-10-22 10:59:23,050 - INFO - Epoch 45/1000
+2025-10-22 11:00:15,439 - INFO - Training loss: 3.808665151702625
+2025-10-22 11:00:19,976 - INFO - Validation Loss: 5.3721056249406605
+2025-10-22 11:00:19,976 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:00:19,976 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:00:19,976 - INFO - No improvement. Early stop counter: 45/100
+2025-10-22 11:00:19,976 - INFO - Epoch 46/1000
+2025-10-22 11:01:12,681 - INFO - Training loss: 3.806811393972216
+2025-10-22 11:01:17,156 - INFO - Validation Loss: 5.420530169098465
+2025-10-22 11:01:17,156 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:01:17,156 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:01:17,156 - INFO - No improvement. Early stop counter: 46/100
+2025-10-22 11:01:17,156 - INFO - Epoch 47/1000
+2025-10-22 11:02:09,570 - INFO - Training loss: 3.806321090826109
+2025-10-22 11:02:13,933 - INFO - Validation Loss: 5.371477489118223
+2025-10-22 11:02:13,934 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:02:13,934 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:02:13,934 - INFO - No improvement. Early stop counter: 47/100
+2025-10-22 11:02:13,934 - INFO - Epoch 48/1000
+2025-10-22 11:03:06,358 - INFO - Training loss: 3.80629474224325
+2025-10-22 11:03:10,720 - INFO - Validation Loss: 5.349147584703234
+2025-10-22 11:03:10,721 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:03:10,721 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:03:10,721 - INFO - No improvement. Early stop counter: 48/100
+2025-10-22 11:03:10,721 - INFO - Epoch 49/1000
+2025-10-22 11:04:03,352 - INFO - Training loss: 3.8046936935552673
+2025-10-22 11:04:07,700 - INFO - Validation Loss: 5.3556446764204235
+2025-10-22 11:04:07,700 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:04:07,700 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:04:07,700 - INFO - No improvement. Early stop counter: 49/100
+2025-10-22 11:04:07,700 - INFO - Epoch 50/1000
+2025-10-22 11:05:00,453 - INFO - Training loss: 3.8030904205151774
+2025-10-22 11:05:04,919 - INFO - Validation Loss: 5.424027434101811
+2025-10-22 11:05:04,919 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:05:04,919 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:05:04,919 - INFO - No improvement. Early stop counter: 50/100
+2025-10-22 11:05:04,919 - INFO - Epoch 51/1000
+2025-10-22 11:05:57,840 - INFO - Training loss: 3.8025955767604893
+2025-10-22 11:06:02,337 - INFO - Validation Loss: 5.388175363893862
+2025-10-22 11:06:02,337 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:06:02,337 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:06:02,337 - INFO - No improvement. Early stop counter: 51/100
+2025-10-22 11:06:02,337 - INFO - Epoch 52/1000
+2025-10-22 11:06:55,160 - INFO - Training loss: 3.8018946008309307
+2025-10-22 11:06:59,521 - INFO - Validation Loss: 5.302493660538285
+2025-10-22 11:06:59,521 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:06:59,521 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:06:59,521 - INFO - No improvement. Early stop counter: 52/100
+2025-10-22 11:06:59,521 - INFO - Epoch 53/1000
+2025-10-22 11:07:51,565 - INFO - Training loss: 3.80298085985237
+2025-10-22 11:07:55,939 - INFO - Validation Loss: 6.4973939259847
+2025-10-22 11:07:55,939 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:07:55,939 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:07:55,939 - INFO - No improvement. Early stop counter: 53/100
+2025-10-22 11:07:55,939 - INFO - Epoch 54/1000
+2025-10-22 11:08:47,679 - INFO - Training loss: 3.8006884332475717
+2025-10-22 11:08:52,154 - INFO - Validation Loss: 5.739164458380805
+2025-10-22 11:08:52,154 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:08:52,154 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:08:52,154 - INFO - No improvement. Early stop counter: 54/100
+2025-10-22 11:08:52,154 - INFO - Epoch 55/1000
+2025-10-22 11:09:44,474 - INFO - Training loss: 3.7998245521630656
+2025-10-22 11:09:49,001 - INFO - Validation Loss: 5.652921447047481
+2025-10-22 11:09:49,001 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:09:49,001 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:09:49,001 - INFO - No improvement. Early stop counter: 55/100
+2025-10-22 11:09:49,001 - INFO - Epoch 56/1000
+2025-10-22 11:10:41,089 - INFO - Training loss: 3.7990084586862745
+2025-10-22 11:10:45,570 - INFO - Validation Loss: 5.439615744131583
+2025-10-22 11:10:45,570 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:10:45,570 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:10:45,570 - INFO - No improvement. Early stop counter: 56/100
+2025-10-22 11:10:45,570 - INFO - Epoch 57/1000
+2025-10-22 11:11:37,163 - INFO - Training loss: 3.799834861435704
+2025-10-22 11:11:41,495 - INFO - Validation Loss: 5.464064412646824
+2025-10-22 11:11:41,495 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:11:41,496 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:11:41,496 - INFO - No improvement. Early stop counter: 57/100
+2025-10-22 11:11:41,496 - INFO - Epoch 58/1000
+2025-10-22 11:12:33,214 - INFO - Training loss: 3.7982326832563515
+2025-10-22 11:12:37,603 - INFO - Validation Loss: 5.3754152986738415
+2025-10-22 11:12:37,603 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:12:37,603 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:12:37,603 - INFO - No improvement. Early stop counter: 58/100
+2025-10-22 11:12:37,603 - INFO - Epoch 59/1000
+2025-10-22 11:13:29,597 - INFO - Training loss: 3.797020418017936
+2025-10-22 11:13:34,155 - INFO - Validation Loss: 5.401980488388626
+2025-10-22 11:13:34,155 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:13:34,155 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:13:34,155 - INFO - No improvement. Early stop counter: 59/100
+2025-10-22 11:13:34,156 - INFO - Epoch 60/1000
+2025-10-22 11:14:26,737 - INFO - Training loss: 3.7967236321731654
+2025-10-22 11:14:31,252 - INFO - Validation Loss: 5.4685912043960005
+2025-10-22 11:14:31,252 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:14:31,252 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:14:31,252 - INFO - No improvement. Early stop counter: 60/100
+2025-10-22 11:14:31,252 - INFO - Epoch 61/1000
+2025-10-22 11:15:23,378 - INFO - Training loss: 3.796251998933334
+2025-10-22 11:15:27,830 - INFO - Validation Loss: 5.44238598258407
+2025-10-22 11:15:27,830 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:15:27,830 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:15:27,830 - INFO - No improvement. Early stop counter: 61/100
+2025-10-22 11:15:27,830 - INFO - Epoch 62/1000
+2025-10-22 11:16:20,390 - INFO - Training loss: 3.795384305815457
+2025-10-22 11:16:24,955 - INFO - Validation Loss: 5.4997100830078125
+2025-10-22 11:16:24,955 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:16:24,956 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:16:24,956 - INFO - No improvement. Early stop counter: 62/100
+2025-10-22 11:16:24,956 - INFO - Epoch 63/1000
+2025-10-22 11:17:17,240 - INFO - Training loss: 3.7946646932783072
+2025-10-22 11:17:21,614 - INFO - Validation Loss: 5.423150451095016
+2025-10-22 11:17:21,614 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:17:21,614 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:17:21,614 - INFO - No improvement. Early stop counter: 63/100
+2025-10-22 11:17:21,614 - INFO - Epoch 64/1000
+2025-10-22 11:18:14,225 - INFO - Training loss: 3.7943517589036313
+2025-10-22 11:18:18,647 - INFO - Validation Loss: 5.438188314437866
+2025-10-22 11:18:18,647 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:18:18,647 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:18:18,648 - INFO - No improvement. Early stop counter: 64/100
+2025-10-22 11:18:18,648 - INFO - Epoch 65/1000
+2025-10-22 11:19:10,860 - INFO - Training loss: 3.7940916082712524
+2025-10-22 11:19:15,256 - INFO - Validation Loss: 5.821453668453075
+2025-10-22 11:19:15,256 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:19:15,256 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:19:15,256 - INFO - No improvement. Early stop counter: 65/100
+2025-10-22 11:19:15,256 - INFO - Epoch 66/1000
+2025-10-22 11:20:07,966 - INFO - Training loss: 3.793626889170215
+2025-10-22 11:20:12,443 - INFO - Validation Loss: 5.335374752680461
+2025-10-22 11:20:12,443 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:20:12,443 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:20:12,443 - INFO - No improvement. Early stop counter: 66/100
+2025-10-22 11:20:12,443 - INFO - Epoch 67/1000
+2025-10-22 11:21:04,967 - INFO - Training loss: 3.7928776794305725
+2025-10-22 11:21:09,343 - INFO - Validation Loss: 5.637731499142117
+2025-10-22 11:21:09,344 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:21:09,344 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:21:09,344 - INFO - No improvement. Early stop counter: 67/100
+2025-10-22 11:21:09,344 - INFO - Epoch 68/1000
+2025-10-22 11:22:01,952 - INFO - Training loss: 3.79361861378121
+2025-10-22 11:22:06,460 - INFO - Validation Loss: 5.453678025139703
+2025-10-22 11:22:06,460 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:22:06,460 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:22:06,460 - INFO - No improvement. Early stop counter: 68/100
+2025-10-22 11:22:06,460 - INFO - Epoch 69/1000
+2025-10-22 11:22:59,348 - INFO - Training loss: 3.792208487761087
+2025-10-22 11:23:03,838 - INFO - Validation Loss: 6.018668254216512
+2025-10-22 11:23:03,838 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:23:03,838 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:23:03,838 - INFO - No improvement. Early stop counter: 69/100
+2025-10-22 11:23:03,838 - INFO - Epoch 70/1000
+2025-10-22 11:23:56,493 - INFO - Training loss: 3.7924648023850427
+2025-10-22 11:24:00,883 - INFO - Validation Loss: 5.506980216061628
+2025-10-22 11:24:00,883 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:24:00,883 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:24:00,883 - INFO - No improvement. Early stop counter: 70/100
+2025-10-22 11:24:00,883 - INFO - Epoch 71/1000
+2025-10-22 11:24:53,392 - INFO - Training loss: 3.791399088651774
+2025-10-22 11:24:57,959 - INFO - Validation Loss: 5.389662875069512
+2025-10-22 11:24:57,959 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:24:57,959 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:24:57,959 - INFO - No improvement. Early stop counter: 71/100
+2025-10-22 11:24:57,959 - INFO - Epoch 72/1000
+2025-10-22 11:25:50,747 - INFO - Training loss: 3.7897908847425237
+2025-10-22 11:25:55,266 - INFO - Validation Loss: 5.554720604861224
+2025-10-22 11:25:55,267 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:25:55,267 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:25:55,267 - INFO - No improvement. Early stop counter: 72/100
+2025-10-22 11:25:55,267 - INFO - Epoch 73/1000
+2025-10-22 11:26:47,900 - INFO - Training loss: 3.7895502431432626
+2025-10-22 11:26:52,327 - INFO - Validation Loss: 5.578827566570705
+2025-10-22 11:26:52,327 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:26:52,327 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:26:52,327 - INFO - No improvement. Early stop counter: 73/100
+2025-10-22 11:26:52,327 - INFO - Epoch 74/1000
+2025-10-22 11:27:44,982 - INFO - Training loss: 3.788935650660339
+2025-10-22 11:27:49,505 - INFO - Validation Loss: 6.021986864231251
+2025-10-22 11:27:49,505 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:27:49,505 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:27:49,505 - INFO - No improvement. Early stop counter: 74/100
+2025-10-22 11:27:49,505 - INFO - Epoch 75/1000
+2025-10-22 11:28:41,681 - INFO - Training loss: 3.7892410835074313
+2025-10-22 11:28:46,152 - INFO - Validation Loss: 6.325575431187947
+2025-10-22 11:28:46,152 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:28:46,152 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:28:46,152 - INFO - No improvement. Early stop counter: 75/100
+2025-10-22 11:28:46,152 - INFO - Epoch 76/1000
+2025-10-22 11:29:38,836 - INFO - Training loss: 3.7881285425005014
+2025-10-22 11:29:43,242 - INFO - Validation Loss: 5.3182667273062245
+2025-10-22 11:29:43,242 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:29:43,242 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:29:43,242 - INFO - No improvement. Early stop counter: 76/100
+2025-10-22 11:29:43,243 - INFO - Epoch 77/1000
+2025-10-22 11:30:35,331 - INFO - Training loss: 3.7876740034732075
+2025-10-22 11:30:39,762 - INFO - Validation Loss: 5.498241592336584
+2025-10-22 11:30:39,763 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:30:39,763 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:30:39,763 - INFO - No improvement. Early stop counter: 77/100
+2025-10-22 11:30:39,763 - INFO - Epoch 78/1000
+2025-10-22 11:31:32,088 - INFO - Training loss: 3.7876699903157838
+2025-10-22 11:31:36,475 - INFO - Validation Loss: 5.555586814880371
+2025-10-22 11:31:36,475 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:31:36,475 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:31:36,475 - INFO - No improvement. Early stop counter: 78/100
+2025-10-22 11:31:36,475 - INFO - Epoch 79/1000
+2025-10-22 11:32:28,714 - INFO - Training loss: 3.787236372185819
+2025-10-22 11:32:33,386 - INFO - Validation Loss: 5.5087331136067705
+2025-10-22 11:32:33,386 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:32:33,386 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:32:33,386 - INFO - No improvement. Early stop counter: 79/100
+2025-10-22 11:32:33,386 - INFO - Epoch 80/1000
+2025-10-22 11:33:25,775 - INFO - Training loss: 3.7867599146326163
+2025-10-22 11:33:30,272 - INFO - Validation Loss: 5.357394695281982
+2025-10-22 11:33:30,272 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:33:30,273 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:33:30,273 - INFO - No improvement. Early stop counter: 80/100
+2025-10-22 11:33:30,273 - INFO - Epoch 81/1000
+2025-10-22 11:34:22,266 - INFO - Training loss: 3.785770735927134
+2025-10-22 11:34:26,763 - INFO - Validation Loss: 5.326274342007107
+2025-10-22 11:34:26,763 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:34:26,763 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:34:26,763 - INFO - No improvement. Early stop counter: 81/100
+2025-10-22 11:34:26,763 - INFO - Epoch 82/1000
+2025-10-22 11:35:18,729 - INFO - Training loss: 3.7853592294554472
+2025-10-22 11:35:23,092 - INFO - Validation Loss: 5.395860442408809
+2025-10-22 11:35:23,093 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:35:23,093 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:35:23,093 - INFO - No improvement. Early stop counter: 82/100
+2025-10-22 11:35:23,093 - INFO - Epoch 83/1000
+2025-10-22 11:36:15,649 - INFO - Training loss: 3.7853743443941936
+2025-10-22 11:36:20,125 - INFO - Validation Loss: 5.523771144725658
+2025-10-22 11:36:20,125 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:36:20,125 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:36:20,125 - INFO - No improvement. Early stop counter: 83/100
+2025-10-22 11:36:20,125 - INFO - Epoch 84/1000
+2025-10-22 11:37:12,301 - INFO - Training loss: 3.7853805978870922
+2025-10-22 11:37:16,797 - INFO - Validation Loss: 5.563028388553196
+2025-10-22 11:37:16,797 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:37:16,797 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:37:16,797 - INFO - No improvement. Early stop counter: 84/100
+2025-10-22 11:37:16,797 - INFO - Epoch 85/1000
+2025-10-22 11:38:09,104 - INFO - Training loss: 3.784245144721516
+2025-10-22 11:38:13,645 - INFO - Validation Loss: 5.469389041264852
+2025-10-22 11:38:13,646 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:38:13,646 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:38:13,646 - INFO - No improvement. Early stop counter: 85/100
+2025-10-22 11:38:13,646 - INFO - Epoch 86/1000
+2025-10-22 11:39:05,682 - INFO - Training loss: 3.7915363058697578
+2025-10-22 11:39:10,052 - INFO - Validation Loss: 6.052493536913836
+2025-10-22 11:39:10,052 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:39:10,052 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:39:10,052 - INFO - No improvement. Early stop counter: 86/100
+2025-10-22 11:39:10,052 - INFO - Epoch 87/1000
+2025-10-22 11:40:01,967 - INFO - Training loss: 3.784696949260861
+2025-10-22 11:40:06,438 - INFO - Validation Loss: 5.545649784582633
+2025-10-22 11:40:06,438 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:40:06,438 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:40:06,438 - INFO - No improvement. Early stop counter: 87/100
+2025-10-22 11:40:06,438 - INFO - Epoch 88/1000
+2025-10-22 11:40:58,903 - INFO - Training loss: 3.7839327098271034
+2025-10-22 11:41:03,449 - INFO - Validation Loss: 5.809338958175094
+2025-10-22 11:41:03,449 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:41:03,449 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:41:03,449 - INFO - No improvement. Early stop counter: 88/100
+2025-10-22 11:41:03,449 - INFO - Epoch 89/1000
+2025-10-22 11:41:55,568 - INFO - Training loss: 3.782763381244084
+2025-10-22 11:42:00,025 - INFO - Validation Loss: 5.472626686096191
+2025-10-22 11:42:00,026 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:42:00,026 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:42:00,026 - INFO - No improvement. Early stop counter: 89/100
+2025-10-22 11:42:00,026 - INFO - Epoch 90/1000
+2025-10-22 11:42:52,138 - INFO - Training loss: 3.7821575103525342
+2025-10-22 11:42:56,627 - INFO - Validation Loss: 5.3317520441832364
+2025-10-22 11:42:56,627 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:42:56,627 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:42:56,628 - INFO - No improvement. Early stop counter: 90/100
+2025-10-22 11:42:56,628 - INFO - Epoch 91/1000
+2025-10-22 11:43:49,324 - INFO - Training loss: 3.782068882574582
+2025-10-22 11:43:53,930 - INFO - Validation Loss: 5.383256991704305
+2025-10-22 11:43:53,930 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:43:53,930 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:43:53,930 - INFO - No improvement. Early stop counter: 91/100
+2025-10-22 11:43:53,930 - INFO - Epoch 92/1000
+2025-10-22 11:44:46,531 - INFO - Training loss: 3.781992835039533
+2025-10-22 11:44:51,039 - INFO - Validation Loss: 5.324266071672793
+2025-10-22 11:44:51,039 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:44:51,039 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:44:51,039 - INFO - No improvement. Early stop counter: 92/100
+2025-10-22 11:44:51,039 - INFO - Epoch 93/1000
+2025-10-22 11:45:43,460 - INFO - Training loss: 3.781455370300975
+2025-10-22 11:45:47,930 - INFO - Validation Loss: 5.255634175406562
+2025-10-22 11:45:47,930 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:45:47,930 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:45:47,930 - INFO - No improvement. Early stop counter: 93/100
+2025-10-22 11:45:47,930 - INFO - Epoch 94/1000
+2025-10-22 11:46:39,986 - INFO - Training loss: 3.780934372427743
+2025-10-22 11:46:44,414 - INFO - Validation Loss: 5.32933497428894
+2025-10-22 11:46:44,414 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:46:44,414 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:46:44,415 - INFO - No improvement. Early stop counter: 94/100
+2025-10-22 11:46:44,415 - INFO - Epoch 95/1000
+2025-10-22 11:47:36,921 - INFO - Training loss: 3.780615255153379
+2025-10-22 11:47:41,431 - INFO - Validation Loss: 5.251916964848836
+2025-10-22 11:47:41,431 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:47:41,431 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:47:41,431 - INFO - No improvement. Early stop counter: 95/100
+2025-10-22 11:47:41,431 - INFO - Epoch 96/1000
+2025-10-22 11:48:33,672 - INFO - Training loss: 3.7806697717592037
+2025-10-22 11:48:38,232 - INFO - Validation Loss: 5.464886630022967
+2025-10-22 11:48:38,232 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:48:38,232 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:48:38,232 - INFO - No improvement. Early stop counter: 96/100
+2025-10-22 11:48:38,232 - INFO - Epoch 97/1000
+2025-10-22 11:49:30,961 - INFO - Training loss: 3.779692376792098
+2025-10-22 11:49:35,525 - INFO - Validation Loss: 5.626650209780093
+2025-10-22 11:49:35,525 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:49:35,525 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:49:35,525 - INFO - No improvement. Early stop counter: 97/100
+2025-10-22 11:49:35,525 - INFO - Epoch 98/1000
+2025-10-22 11:50:27,401 - INFO - Training loss: 3.779563440290909
+2025-10-22 11:50:31,868 - INFO - Validation Loss: 5.281867080264622
+2025-10-22 11:50:31,868 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:50:31,868 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:50:31,868 - INFO - No improvement. Early stop counter: 98/100
+2025-10-22 11:50:31,868 - INFO - Epoch 99/1000
+2025-10-22 11:51:23,731 - INFO - Training loss: 3.779416751595183
+2025-10-22 11:51:28,253 - INFO - Validation Loss: 5.269876806824295
+2025-10-22 11:51:28,253 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:51:28,253 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:51:28,253 - INFO - No improvement. Early stop counter: 99/100
+2025-10-22 11:51:28,253 - INFO - Epoch 100/1000
+2025-10-22 11:52:20,476 - INFO - Training loss: 3.7797647175176183
+2025-10-22 11:52:24,870 - INFO - Validation Loss: 5.322681930330065
+2025-10-22 11:52:24,870 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'SHR@5': 0.0, 'MHR@10': 0.0, 'SHR@10': 0.0, 'MHR@20': 0.0, 'SHR@20': 0.0}
+2025-10-22 11:52:24,870 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'SNDCG@5': 0.0, 'MNDCG@10': 0.0, 'SNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@20': 0.0}
+2025-10-22 11:52:24,870 - INFO - No improvement. Early stop counter: 100/100
+2025-10-22 11:52:24,870 - INFO - Early stopping triggered.
+2025-10-22 11:52:24,870 - INFO - No best model was saved during training.

@@ -1,0 +1,195 @@
+2025-10-30 17:29:36,158 - INFO - Configuration: {'experiment_name': 'beauty_rkmeans', 'seed': 2025, 'device': 'cuda:2', 'dataset_path': '../data/Beauty', 'train_file': 'train_3.parquet', 'valid_file': 'valid_3.parquet', 'test_file': 'test_3.parquet', 'code_path': '../data/Beauty/Beauty_rkmeans.npy', 'max_len': 50, 'target_len': 3, 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'num_epochs': 500, 'batch_size': 256, 'lr': 0.0001, 'early_stop': 20, 'test_interval': 3, 'warm_up_epochs': 50, 'infer_size': 128, 'beam_size': 100, 'topk_list': [5, 10, 20], 'use_filter': True, 'log_path': './logs/tiger_Beauty_rkmeans_beam100.log', 'save_path': './ckpt/tiger_Beauty_rkmeans_beam100.pth'}
+2025-10-30 17:29:36,212 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-30 17:29:40,069 - INFO - Epoch 1/500
+2025-10-30 17:29:59,551 - INFO - Training loss: 5.515234837984906
+2025-10-30 17:29:59,551 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:29:59,551 - INFO - Epoch 2/500
+2025-10-30 17:30:18,802 - INFO - Training loss: 4.577248845020486
+2025-10-30 17:30:18,802 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:30:18,802 - INFO - Epoch 3/500
+2025-10-30 17:30:38,034 - INFO - Training loss: 4.199515357363824
+2025-10-30 17:30:38,034 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:30:38,034 - INFO - Epoch 4/500
+2025-10-30 17:30:57,274 - INFO - Training loss: 3.944706819576924
+2025-10-30 17:30:57,274 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:30:57,274 - INFO - Epoch 5/500
+2025-10-30 17:31:16,526 - INFO - Training loss: 3.750341737736537
+2025-10-30 17:31:16,526 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:31:16,526 - INFO - Epoch 6/500
+2025-10-30 17:31:35,786 - INFO - Training loss: 3.5896231062585415
+2025-10-30 17:31:35,787 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:31:35,787 - INFO - Epoch 7/500
+2025-10-30 17:31:55,093 - INFO - Training loss: 3.453008886156135
+2025-10-30 17:31:55,093 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:31:55,093 - INFO - Epoch 8/500
+2025-10-30 17:32:14,421 - INFO - Training loss: 3.333759097413644
+2025-10-30 17:32:14,422 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:32:14,422 - INFO - Epoch 9/500
+2025-10-30 17:32:33,720 - INFO - Training loss: 3.2277496140762416
+2025-10-30 17:32:33,720 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:32:33,720 - INFO - Epoch 10/500
+2025-10-30 17:32:53,033 - INFO - Training loss: 3.1313009701627594
+2025-10-30 17:32:53,033 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:32:53,033 - INFO - Epoch 11/500
+2025-10-30 17:33:12,356 - INFO - Training loss: 3.044807631210242
+2025-10-30 17:33:12,356 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:33:12,356 - INFO - Epoch 12/500
+2025-10-30 17:33:31,701 - INFO - Training loss: 2.967560072850915
+2025-10-30 17:33:31,702 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:33:31,702 - INFO - Epoch 13/500
+2025-10-30 17:34:05,794 - INFO - Configuration: {'experiment_name': 'beauty_rkmeans', 'seed': 2025, 'device': 'cuda:2', 'dataset_path': '../data/Beauty', 'train_file': 'train_3.parquet', 'valid_file': 'valid_3.parquet', 'test_file': 'test_3.parquet', 'code_path': '../data/Beauty/Beauty_rkmeans.npy', 'max_len': 50, 'target_len': 3, 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'num_epochs': 500, 'batch_size': 256, 'lr': 0.0001, 'early_stop': 20, 'test_interval': 3, 'warm_up_epochs': 50, 'infer_size': 128, 'beam_size': 100, 'topk_list': [5, 10, 20], 'use_filter': False, 'log_path': './logs/tiger_Beauty_rkmeans_beam100.log', 'save_path': './ckpt/tiger_Beauty_rkmeans_beam100.pth'}
+2025-10-30 17:34:05,847 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-30 17:34:09,712 - INFO - Epoch 1/500
+2025-10-30 17:34:29,238 - INFO - Training loss: 5.595635651210167
+2025-10-30 17:34:29,238 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:34:29,238 - INFO - Epoch 2/500
+2025-10-30 17:34:48,540 - INFO - Training loss: 4.703393424689437
+2025-10-30 17:34:48,540 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:34:48,540 - INFO - Epoch 3/500
+2025-10-30 17:35:07,870 - INFO - Training loss: 4.299279372785344
+2025-10-30 17:35:07,870 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:35:07,870 - INFO - Epoch 4/500
+2025-10-30 17:35:27,157 - INFO - Training loss: 4.019645754851442
+2025-10-30 17:35:27,158 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:35:27,158 - INFO - Epoch 5/500
+2025-10-30 17:35:46,430 - INFO - Training loss: 3.8062491203819575
+2025-10-30 17:35:46,431 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:35:46,431 - INFO - Epoch 6/500
+2025-10-30 17:36:05,700 - INFO - Training loss: 3.636748762770072
+2025-10-30 17:36:05,700 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:36:05,700 - INFO - Epoch 7/500
+2025-10-30 17:36:24,975 - INFO - Training loss: 3.4881431643523317
+2025-10-30 17:36:24,975 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:36:24,975 - INFO - Epoch 8/500
+2025-10-30 17:36:44,279 - INFO - Training loss: 3.3613230742555755
+2025-10-30 17:36:44,279 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:36:44,279 - INFO - Epoch 9/500
+2025-10-30 17:37:03,545 - INFO - Training loss: 3.250838333002016
+2025-10-30 17:37:03,546 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:37:03,546 - INFO - Epoch 10/500
+2025-10-30 17:37:22,855 - INFO - Training loss: 3.1518605061749505
+2025-10-30 17:37:22,855 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:37:22,855 - INFO - Epoch 11/500
+2025-10-30 17:37:42,193 - INFO - Training loss: 3.062801997754827
+2025-10-30 17:37:42,194 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:37:42,194 - INFO - Epoch 12/500
+2025-10-30 17:38:01,524 - INFO - Training loss: 2.980017604774603
+2025-10-30 17:38:01,524 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:38:01,524 - INFO - Epoch 13/500
+2025-10-30 17:38:20,849 - INFO - Training loss: 2.906742122586213
+2025-10-30 17:38:20,849 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:38:20,849 - INFO - Epoch 14/500
+2025-10-30 17:38:40,130 - INFO - Training loss: 2.841461474669046
+2025-10-30 17:38:40,131 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:38:40,131 - INFO - Epoch 15/500
+2025-10-30 17:38:59,421 - INFO - Training loss: 2.78028250539769
+2025-10-30 17:38:59,421 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:38:59,421 - INFO - Epoch 16/500
+2025-10-30 17:39:18,733 - INFO - Training loss: 2.723487301245748
+2025-10-30 17:39:18,733 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:39:18,734 - INFO - Epoch 17/500
+2025-10-30 17:39:38,032 - INFO - Training loss: 2.6728121288661852
+2025-10-30 17:39:38,033 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:39:38,033 - INFO - Epoch 18/500
+2025-10-30 17:39:57,373 - INFO - Training loss: 2.624839768063423
+2025-10-30 17:39:57,373 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:39:57,373 - INFO - Epoch 19/500
+2025-10-30 17:40:16,688 - INFO - Training loss: 2.5813537296636144
+2025-10-30 17:40:16,688 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:40:16,688 - INFO - Epoch 20/500
+2025-10-30 17:40:35,979 - INFO - Training loss: 2.5404506355690555
+2025-10-30 17:40:35,979 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:40:35,979 - INFO - Epoch 21/500
+2025-10-30 17:40:55,277 - INFO - Training loss: 2.5023205639929746
+2025-10-30 17:40:55,277 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:40:55,277 - INFO - Epoch 22/500
+2025-10-30 17:41:14,608 - INFO - Training loss: 2.466169859443963
+2025-10-30 17:41:14,609 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:41:14,609 - INFO - Epoch 23/500
+2025-10-30 17:41:33,961 - INFO - Training loss: 2.432768607272782
+2025-10-30 17:41:33,961 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:41:33,961 - INFO - Epoch 24/500
+2025-10-30 17:41:53,263 - INFO - Training loss: 2.4019690931842312
+2025-10-30 17:41:53,264 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:41:53,264 - INFO - Epoch 25/500
+2025-10-30 17:42:12,533 - INFO - Training loss: 2.3690939082779696
+2025-10-30 17:42:12,533 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:42:12,533 - INFO - Epoch 26/500
+2025-10-30 17:42:31,803 - INFO - Training loss: 2.341095860443968
+2025-10-30 17:42:31,804 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:42:31,804 - INFO - Epoch 27/500
+2025-10-30 17:42:51,109 - INFO - Training loss: 2.315691375199643
+2025-10-30 17:42:51,109 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:42:51,109 - INFO - Epoch 28/500
+2025-10-30 17:43:10,436 - INFO - Training loss: 2.2906507220348167
+2025-10-30 17:43:10,436 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:43:10,436 - INFO - Epoch 29/500
+2025-10-30 17:43:29,731 - INFO - Training loss: 2.264855492714397
+2025-10-30 17:43:29,731 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:43:29,731 - INFO - Epoch 30/500
+2025-10-30 17:43:48,987 - INFO - Training loss: 2.241341636167558
+2025-10-30 17:43:48,987 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:43:48,988 - INFO - Epoch 31/500
+2025-10-30 17:44:08,234 - INFO - Training loss: 2.2209266817103552
+2025-10-30 17:44:08,235 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:44:08,235 - INFO - Epoch 32/500
+2025-10-30 17:44:27,519 - INFO - Training loss: 2.1988964866659493
+2025-10-30 17:44:27,519 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:44:27,519 - INFO - Epoch 33/500
+2025-10-30 17:44:46,793 - INFO - Training loss: 2.178850185271748
+2025-10-30 17:44:46,793 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:44:46,793 - INFO - Epoch 34/500
+2025-10-30 17:45:06,076 - INFO - Training loss: 2.1586641519429297
+2025-10-30 17:45:06,076 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:45:06,076 - INFO - Epoch 35/500
+2025-10-30 17:45:25,367 - INFO - Training loss: 2.140546060807212
+2025-10-30 17:45:25,367 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:45:25,367 - INFO - Epoch 36/500
+2025-10-30 17:45:44,696 - INFO - Training loss: 2.1216476736122005
+2025-10-30 17:45:44,696 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:45:44,696 - INFO - Epoch 37/500
+2025-10-30 17:46:04,017 - INFO - Training loss: 2.103385609621442
+2025-10-30 17:46:04,017 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:46:04,017 - INFO - Epoch 38/500
+2025-10-30 17:46:23,341 - INFO - Training loss: 2.0872623820544622
+2025-10-30 17:46:23,341 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:46:23,341 - INFO - Epoch 39/500
+2025-10-30 17:46:42,672 - INFO - Training loss: 2.0701828828737057
+2025-10-30 17:46:42,672 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:46:42,672 - INFO - Epoch 40/500
+2025-10-30 17:47:02,021 - INFO - Training loss: 2.052528645739209
+2025-10-30 17:47:02,021 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:47:02,021 - INFO - Epoch 41/500
+2025-10-30 17:47:21,373 - INFO - Training loss: 2.039257664254258
+2025-10-30 17:47:21,373 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:47:21,373 - INFO - Epoch 42/500
+2025-10-30 17:47:40,711 - INFO - Training loss: 2.0231590623962146
+2025-10-30 17:47:40,711 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:47:40,711 - INFO - Epoch 43/500
+2025-10-30 17:48:00,078 - INFO - Training loss: 2.0068752832252885
+2025-10-30 17:48:00,078 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:48:00,078 - INFO - Epoch 44/500
+2025-10-30 17:48:19,423 - INFO - Training loss: 1.9916127860213124
+2025-10-30 17:48:19,424 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:48:19,424 - INFO - Epoch 45/500
+2025-10-30 17:48:38,796 - INFO - Training loss: 1.9787975063537087
+2025-10-30 17:48:38,796 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:48:38,796 - INFO - Epoch 46/500
+2025-10-30 17:48:58,132 - INFO - Training loss: 1.9656289356380867
+2025-10-30 17:48:58,132 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:48:58,132 - INFO - Epoch 47/500
+2025-10-30 17:49:17,449 - INFO - Training loss: 1.9533398484384548
+2025-10-30 17:49:17,449 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:49:17,449 - INFO - Epoch 48/500
+2025-10-30 17:49:36,784 - INFO - Training loss: 1.93826229146073
+2025-10-30 17:49:36,784 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:49:36,784 - INFO - Epoch 49/500
+2025-10-30 17:49:56,105 - INFO - Training loss: 1.927571266057105
+2025-10-30 17:49:56,105 - INFO - Warm-up phase: skipping evaluation (will start at epoch 51)
+2025-10-30 17:49:56,105 - INFO - Epoch 50/500

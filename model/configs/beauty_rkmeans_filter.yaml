@@ -1,0 +1,55 @@
+# TIGER 实验配置 - Beauty数据集 + RKMeans编码
+# 使用方法: python main.py --config configs/beauty_rkmeans_filter.yaml
+
+# 实验基本信息
+experiment:
+  name: "beauty_rkmeans"
+  seed: 2025
+  device: "cuda:3"
+
+# 数据配置
+data:
+  dataset_path: "../data/Beauty"
+  train_file: "train_3.parquet"
+  valid_file: "valid_3.parquet"
+  test_file: "test_3.parquet"
+  code_path: "../data/Beauty/Beauty_rkmeans.npy"
+  max_len: 50
+  target_len: 3
+
+# 模型配置
+model:
+  num_layers: 4
+  num_decoder_layers: 4
+  d_model: 128
+  d_ff: 1024
+  num_heads: 6
+  d_kv: 64
+  dropout_rate: 0.1
+  vocab_size: 1025
+  pad_token_id: 0
+  eos_token_id: 0
+  feed_forward_proj: "relu"
+  code_len: 4
+
+# 训练配置
+training:
+  num_epochs: 500
+  batch_size: 256
+  lr: 0.0001
+  early_stop: 20
+  test_interval: 3
+  warm_up_epochs: 50  # 前N个epoch只训练不评估，加速训练
+
+# 推理配置
+inference:
+  infer_size: 128
+  beam_size: 100
+  topk_list: [5, 10, 20]
+  use_filter: true  # 是否过滤无法映射的语义ID序列
+
+# 输出配置
+output:
+  log_path: "./logs/tiger_Beauty_rkmeans_filter.log"
+  save_path: "./ckpt/tiger_Beauty_rkmeans_filter.pth"
+

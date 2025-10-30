@@ -1,0 +1,673 @@
+2025-10-22 14:50:56,695 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 14:50:56,748 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 14:53:11,726 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 14:53:11,800 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:11:28,204 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:11:28,277 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:17:35,921 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:17:35,973 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:18:25,760 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:18:25,834 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:21:24,364 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:21:24,438 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:23:11,496 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:23:11,549 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:23:15,900 - INFO - Epoch 1/200
+2025-10-22 15:26:29,359 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:26:29,412 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:26:33,757 - INFO - Epoch 1/200
+2025-10-22 15:29:27,949 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:29:28,002 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:29:32,365 - INFO - Epoch 1/200
+2025-10-22 15:29:52,204 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:29:52,258 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:29:56,555 - INFO - Epoch 1/200
+2025-10-22 15:31:45,892 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:31:45,965 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:31:56,986 - INFO - Epoch 1/200
+2025-10-22 15:33:12,615 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:33:12,689 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:35:53,080 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:35:53,155 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:39:31,917 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:39:31,970 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:39:36,623 - INFO - Epoch 1/200
+2025-10-22 15:39:43,601 - INFO - Training loss: 5.15211927424596
+2025-10-22 15:43:53,098 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 20, 'target_len': 3, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/tiger_3.log', 'seed': 2025, 'save_path': './ckpt/tiger_3.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 30}
+2025-10-22 15:43:53,152 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-22 15:43:58,055 - INFO - Epoch 1/200
+2025-10-22 15:44:05,088 - INFO - Training loss: 5.160616523060718
+2025-10-22 15:47:57,478 - INFO - Validation metrics: {'MHR@5': 0.0019933127572016466, 'MNDCG@5': 0.0018043728338249007, 'MHR@10': 0.0023791152263374494, 'MNDCG@10': 0.0019232954558252306, 'SHR@5': 0.001255947158859266, 'SNDCG@5': 0.0011820412296270249, 'SHR@10': 0.0013568382824069572, 'SNDCG@10': 0.0012166840598507949}
+2025-10-22 15:47:57,479 - INFO - Epoch 2/200
+2025-10-22 15:48:04,348 - INFO - Training loss: 4.302923631401701
+2025-10-22 15:51:54,521 - INFO - Validation metrics: {'MHR@5': 0.008744855967078193, 'MNDCG@5': 0.005894304474978304, 'MHR@10': 0.012810479129923573, 'MNDCG@10': 0.007239224259394441, 'SHR@5': 0.008741568327566632, 'SNDCG@5': 0.005869947894158786, 'SHR@10': 0.012729787400964232, 'SNDCG@10': 0.007214161001661684}
+2025-10-22 15:51:54,522 - INFO - Epoch 3/200
+2025-10-22 15:52:01,371 - INFO - Training loss: 4.003795854206191
+2025-10-22 15:56:01,569 - INFO - Validation metrics: {'MHR@5': 0.010446061140505582, 'MNDCG@5': 0.007285048021801637, 'MHR@10': 0.01430408583186362, 'MNDCG@10': 0.008545538166893981, 'SHR@5': 0.01024069086882197, 'SNDCG@5': 0.007157748172324588, 'SHR@10': 0.013641386681830417, 'SNDCG@10': 0.008286656018146502}
+2025-10-22 15:59:50,184 - INFO - Test Metrics at epoch 3: {'MHR@5': 0.006475970017636681, 'MNDCG@5': 0.004299928553539452, 'MHR@10': 0.009626690182245745, 'MNDCG@10': 0.005326560353201979, 'SHR@5': 0.005553636747655511, 'SNDCG@5': 0.003762434472752583, 'SHR@10': 0.007942316874730716, 'SNDCG@10': 0.004543849174125537}
+2025-10-22 15:59:50,208 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 15:59:50,208 - INFO - Epoch 4/200
+2025-10-22 15:59:57,065 - INFO - Training loss: 3.799079889691742
+2025-10-22 16:03:51,752 - INFO - Validation metrics: {'MHR@5': 0.012005805408583186, 'MNDCG@5': 0.008581472320248838, 'MHR@10': 0.0175025720164609, 'MNDCG@10': 0.010343820880955689, 'SHR@5': 0.011599414598044826, 'SNDCG@5': 0.008410927259062142, 'SHR@10': 0.01651773321102102, 'SNDCG@10': 0.010008335772729108}
+2025-10-22 16:03:51,753 - INFO - Epoch 5/200
+2025-10-22 16:03:58,714 - INFO - Training loss: 3.6313981357233485
+2025-10-22 16:07:58,323 - INFO - Validation metrics: {'MHR@5': 0.01215094062316285, 'MNDCG@5': 0.008613709322496195, 'MHR@10': 0.018531378600823045, 'MNDCG@10': 0.010672251077808736, 'SHR@5': 0.011511792725188331, 'SNDCG@5': 0.00834928787998367, 'SHR@10': 0.01713344044344257, 'SNDCG@10': 0.010191036370270684}
+2025-10-22 16:07:58,324 - INFO - Epoch 6/200
+2025-10-22 16:08:05,350 - INFO - Training loss: 3.486676474523278
+2025-10-22 16:11:57,534 - INFO - Validation metrics: {'MHR@5': 0.01356554967666079, 'MNDCG@5': 0.009539658183349578, 'MHR@10': 0.019383818342151676, 'MNDCG@10': 0.01142453738714478, 'SHR@5': 0.013059886143920367, 'SNDCG@5': 0.009360573452636448, 'SHR@10': 0.018342515826014236, 'SNDCG@10': 0.011099618811920417}
+2025-10-22 16:15:52,928 - INFO - Test Metrics at epoch 6: {'MHR@5': 0.009128821281599064, 'MNDCG@5': 0.005903382056146403, 'MHR@10': 0.013051146384479725, 'MNDCG@10': 0.007178208179845694, 'SHR@5': 0.0071049679738006, 'SNDCG@5': 0.004773237619609137, 'SHR@10': 0.00994317815671822, 'SNDCG@10': 0.005696091267271472}
+2025-10-22 16:15:52,976 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 16:15:52,976 - INFO - Epoch 7/200
+2025-10-22 16:15:59,992 - INFO - Training loss: 3.357567699261884
+2025-10-22 16:19:55,896 - INFO - Validation metrics: {'MHR@5': 0.01377498530276308, 'MNDCG@5': 0.009417452620947545, 'MHR@10': 0.020541225749559074, 'MNDCG@10': 0.011593884985491085, 'SHR@5': 0.01297715263848831, 'SNDCG@5': 0.009122093155453051, 'SHR@10': 0.018581921155853803, 'SNDCG@10': 0.010991636327708046}
+2025-10-22 16:19:55,897 - INFO - Epoch 8/200
+2025-10-22 16:20:02,917 - INFO - Training loss: 3.2441734202081265
+2025-10-22 16:23:58,219 - INFO - Validation metrics: {'MHR@5': 0.015123456790123455, 'MNDCG@5': 0.009832637405712271, 'MHR@10': 0.023835243974132843, 'MNDCG@10': 0.012615657874500575, 'SHR@5': 0.014496368936375261, 'SNDCG@5': 0.009600985797323505, 'SHR@10': 0.022040112221556274, 'SNDCG@10': 0.01207012854479238}
+2025-10-22 16:23:58,220 - INFO - Epoch 9/200
+2025-10-22 16:24:04,938 - INFO - Training loss: 3.1421082579223802
+2025-10-22 16:28:03,033 - INFO - Validation metrics: {'MHR@5': 0.01605673133450912, 'MNDCG@5': 0.010710323516644277, 'MHR@10': 0.025699955908289218, 'MNDCG@10': 0.013816351094740267, 'SHR@5': 0.015392584099751512, 'SNDCG@5': 0.010512857467043172, 'SHR@10': 0.02336799412496907, 'SNDCG@10': 0.013207622653778282}
+2025-10-22 16:31:48,204 - INFO - Test Metrics at epoch 9: {'MHR@5': 0.010800631981187544, 'MNDCG@5': 0.007528369696553475, 'MHR@10': 0.01687610229276895, 'MNDCG@10': 0.009459974396751744, 'SHR@5': 0.00891590896716337, 'SNDCG@5': 0.006435876951711792, 'SHR@10': 0.012066825239252881, 'SNDCG@10': 0.007543987808155644}
+2025-10-22 16:31:48,246 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 16:31:48,246 - INFO - Epoch 10/200
+2025-10-22 16:31:55,265 - INFO - Training loss: 3.0520208627818017
+2025-10-22 16:35:45,664 - INFO - Validation metrics: {'MHR@5': 0.01801697530864197, 'MNDCG@5': 0.011996898090614553, 'MHR@10': 0.027998236331569646, 'MNDCG@10': 0.015186532818552497, 'SHR@5': 0.017243750483651732, 'SNDCG@5': 0.01179090178942547, 'SHR@10': 0.025241169811891017, 'SNDCG@10': 0.01451165873462879}
+2025-10-22 16:35:45,665 - INFO - Epoch 11/200
+2025-10-22 16:35:52,586 - INFO - Training loss: 2.9704142109641816
+2025-10-22 16:39:52,126 - INFO - Validation metrics: {'MHR@5': 0.018435846560846552, 'MNDCG@5': 0.012262258479334919, 'MHR@10': 0.02856224279835391, 'MNDCG@10': 0.015527527217158069, 'SHR@5': 0.01737703028244071, 'SNDCG@5': 0.011842053639174403, 'SHR@10': 0.025126624900026207, 'SNDCG@10': 0.014476198996847602}
+2025-10-22 16:39:52,127 - INFO - Epoch 12/200
+2025-10-22 16:39:59,175 - INFO - Training loss: 2.8949465312105316
+2025-10-22 16:43:37,717 - INFO - Validation metrics: {'MHR@5': 0.019062316284538503, 'MNDCG@5': 0.012626859803396978, 'MHR@10': 0.028529174015285118, 'MNDCG@10': 0.015683979927110563, 'SHR@5': 0.01780105228142506, 'SNDCG@5': 0.012080532167850766, 'SHR@10': 0.02551949703932174, 'SNDCG@10': 0.014636853730506777}
+2025-10-22 16:47:33,215 - INFO - Test Metrics at epoch 12: {'MHR@5': 0.011941504997060563, 'MNDCG@5': 0.00795215875794389, 'MHR@10': 0.018290711346266888, 'MNDCG@10': 0.010001150329205039, 'SHR@5': 0.00905545265177258, 'SNDCG@5': 0.006420693064879478, 'SHR@10': 0.013754947311106531, 'SNDCG@10': 0.007956481378579981}
+2025-10-22 16:47:33,265 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 16:47:33,266 - INFO - Epoch 13/200
+2025-10-22 16:47:40,106 - INFO - Training loss: 2.8272057525272474
+2025-10-22 16:51:26,479 - INFO - Validation metrics: {'MHR@5': 0.01935074955908289, 'MNDCG@5': 0.012933143154186262, 'MHR@10': 0.03126102292768958, 'MNDCG@10': 0.01674595658789889, 'SHR@5': 0.01832514339917786, 'SNDCG@5': 0.012570935866450424, 'SHR@10': 0.02808013367465189, 'SNDCG@10': 0.015836047289992182}
+2025-10-22 16:51:26,480 - INFO - Epoch 14/200
+2025-10-22 16:51:33,518 - INFO - Training loss: 2.7660710105682886
+2025-10-22 16:55:28,107 - INFO - Validation metrics: {'MHR@5': 0.02200360082304526, 'MNDCG@5': 0.014142185085304562, 'MHR@10': 0.03224206349206349, 'MNDCG@10': 0.01742408903109898, 'SHR@5': 0.02088935065021487, 'SNDCG@5': 0.013674336630962762, 'SHR@10': 0.028932307416750937, 'SNDCG@10': 0.016367443001145954}
+2025-10-22 16:55:28,108 - INFO - Epoch 15/200
+2025-10-22 16:55:34,930 - INFO - Training loss: 2.7108992198326067
+2025-10-22 16:59:34,749 - INFO - Validation metrics: {'MHR@5': 0.02010765726043504, 'MNDCG@5': 0.013243558022976415, 'MHR@10': 0.033768738977072325, 'MNDCG@10': 0.017603250315284903, 'SHR@5': 0.018807956895855352, 'SNDCG@5': 0.012659209401401809, 'SHR@10': 0.029798330196677644, 'SNDCG@10': 0.016269100511245315}
+2025-10-22 17:03:22,070 - INFO - Test Metrics at epoch 15: {'MHR@5': 0.013468180482069367, 'MNDCG@5': 0.008795523960941194, 'MHR@10': 0.021472663139329783, 'MNDCG@10': 0.011387494491141648, 'SHR@5': 0.010253420922114412, 'SNDCG@5': 0.007004915195583663, 'SHR@10': 0.01594225630399804, 'SNDCG@10': 0.00885007258082917}
+2025-10-22 17:03:22,123 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 17:03:22,123 - INFO - Epoch 16/200
+2025-10-22 17:03:29,091 - INFO - Training loss: 2.6583178283116005
+2025-10-22 17:07:17,650 - INFO - Validation metrics: {'MHR@5': 0.020170120517342724, 'MNDCG@5': 0.01330680326130458, 'MHR@10': 0.03362360376249265, 'MNDCG@10': 0.017645626729830603, 'SHR@5': 0.01846896111282102, 'SNDCG@5': 0.012526645922088906, 'SHR@10': 0.029884784847366664, 'SNDCG@10': 0.016274176539712082}
+2025-10-22 17:07:17,651 - INFO - Epoch 17/200
+2025-10-22 17:07:24,609 - INFO - Training loss: 2.6112375832136783
+2025-10-22 17:11:19,735 - INFO - Validation metrics: {'MHR@5': 0.023225308641975292, 'MNDCG@5': 0.015102089346898362, 'MHR@10': 0.03606885655496767, 'MNDCG@10': 0.01922831890372812, 'SHR@5': 0.021141068111686936, 'SNDCG@5': 0.013927786692497614, 'SHR@10': 0.032115324730978626, 'SNDCG@10': 0.017476482391713438}
+2025-10-22 17:11:19,736 - INFO - Epoch 18/200
+2025-10-22 17:11:26,816 - INFO - Training loss: 2.569110815751486
+2025-10-22 17:15:12,313 - INFO - Validation metrics: {'MHR@5': 0.02155349794238681, 'MNDCG@5': 0.0137895083000888, 'MHR@10': 0.035683054085831875, 'MNDCG@10': 0.01832263065809687, 'SHR@5': 0.01930694274061488, 'SNDCG@5': 0.01264828175971757, 'SHR@10': 0.0315968400858138, 'SNDCG@10': 0.016612053254497015}
+2025-10-22 17:15:12,313 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 17:15:12,313 - INFO - Epoch 19/200
+2025-10-22 17:15:19,382 - INFO - Training loss: 2.5287569461588086
+2025-10-22 17:19:07,813 - INFO - Validation metrics: {'MHR@5': 0.023080173427395635, 'MNDCG@5': 0.014906346598129306, 'MHR@10': 0.03846083186360963, 'MNDCG@10': 0.0198560501719631, 'SHR@5': 0.0214230402893804, 'SNDCG@5': 0.014232773782179638, 'SHR@10': 0.03410539761394896, 'SNDCG@10': 0.018410069085895778}
+2025-10-22 17:19:07,814 - INFO - Epoch 20/200
+2025-10-22 17:19:14,581 - INFO - Training loss: 2.490512420345285
+2025-10-22 17:23:04,183 - INFO - Validation metrics: {'MHR@5': 0.023611111111111097, 'MNDCG@5': 0.015359561946515879, 'MHR@10': 0.0392820399764844, 'MNDCG@10': 0.02034681748361092, 'SHR@5': 0.021905782415396504, 'SNDCG@5': 0.014341684335308412, 'SHR@10': 0.034987017365187494, 'SNDCG@10': 0.01854924397667061}
+2025-10-22 17:23:04,184 - INFO - Epoch 21/200
+2025-10-22 17:23:11,073 - INFO - Training loss: 2.4583203193195704
+2025-10-22 17:27:07,617 - INFO - Validation metrics: {'MHR@5': 0.023980379188712507, 'MNDCG@5': 0.01597963588048441, 'MHR@10': 0.039136904761904776, 'MNDCG@10': 0.020880316706539358, 'SHR@5': 0.022269550622185264, 'SNDCG@5': 0.015102755846315144, 'SHR@10': 0.03535792097883891, 'SNDCG@10': 0.019389123663465423}
+2025-10-22 17:31:03,440 - INFO - Test Metrics at epoch 21: {'MHR@5': 0.01417548500881833, 'MNDCG@5': 0.009191955934173266, 'MHR@10': 0.02377094356261021, 'MNDCG@10': 0.012312555443174016, 'SHR@5': 0.011001313190908244, 'SNDCG@5': 0.00749519492061544, 'SHR@10': 0.018144312360997575, 'SNDCG@10': 0.009835481615066914}
+2025-10-22 17:31:03,488 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 17:31:03,488 - INFO - Epoch 22/200
+2025-10-22 17:31:10,395 - INFO - Training loss: 2.425053816267898
+2025-10-22 17:34:51,820 - INFO - Validation metrics: {'MHR@5': 0.02571649029982363, 'MNDCG@5': 0.016555211059426454, 'MHR@10': 0.04120921516754851, 'MNDCG@10': 0.021493539359902402, 'SHR@5': 0.023756711962236138, 'SNDCG@5': 0.015431775942669786, 'SHR@10': 0.036922387452341617, 'SNDCG@10': 0.01967448745131537}
+2025-10-22 17:34:51,821 - INFO - Epoch 23/200
+2025-10-22 17:34:58,638 - INFO - Training loss: 2.395900266796517
+2025-10-22 17:38:51,364 - INFO - Validation metrics: {'MHR@5': 0.025780790711346254, 'MNDCG@5': 0.016222407270925436, 'MHR@10': 0.04108245149911819, 'MNDCG@10': 0.021150675130373345, 'SHR@5': 0.023656753872771823, 'SNDCG@5': 0.01526155183467157, 'SHR@10': 0.03664078506282641, 'SNDCG@10': 0.019509762628418657}
+2025-10-22 17:38:51,365 - INFO - Epoch 24/200
+2025-10-22 17:38:58,281 - INFO - Training loss: 2.3667956637270624
+2025-10-22 17:42:58,086 - INFO - Validation metrics: {'MHR@5': 0.026262125220458527, 'MNDCG@5': 0.01669314522930805, 'MHR@10': 0.04201205173427397, 'MNDCG@10': 0.021753972519195384, 'SHR@5': 0.024172871453836068, 'SNDCG@5': 0.01564799160694807, 'SHR@10': 0.03767597223186704, 'SNDCG@10': 0.02004152095170104}
+2025-10-22 17:46:56,286 - INFO - Test Metrics at epoch 24: {'MHR@5': 0.0133395796590241, 'MNDCG@5': 0.008676062838609597, 'MHR@10': 0.02320877425044089, 'MNDCG@10': 0.011873962212509052, 'SHR@5': 0.01125102763811102, 'SNDCG@5': 0.007365206970477286, 'SHR@10': 0.017571666377228075, 'SNDCG@10': 0.009453900483934964}
+2025-10-22 17:46:56,336 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 17:46:56,336 - INFO - Epoch 25/200
+2025-10-22 17:47:03,346 - INFO - Training loss: 2.3399586091494426
+2025-10-22 17:50:57,120 - INFO - Validation metrics: {'MHR@5': 0.026568930041152256, 'MNDCG@5': 0.016972754327947162, 'MHR@10': 0.041563786008230456, 'MNDCG@10': 0.02180356598232622, 'SHR@5': 0.02477289803358152, 'SNDCG@5': 0.015927713327134385, 'SHR@10': 0.037439556178786366, 'SNDCG@10': 0.020069084106251155}
+2025-10-22 17:50:57,121 - INFO - Epoch 26/200
+2025-10-22 17:51:04,197 - INFO - Training loss: 2.3144315114900387
+2025-10-22 17:54:54,249 - INFO - Validation metrics: {'MHR@5': 0.027594062316284525, 'MNDCG@5': 0.018123096069272367, 'MHR@10': 0.04395576131687243, 'MNDCG@10': 0.0233487964076866, 'SHR@5': 0.02606771486794695, 'SNDCG@5': 0.017266378646752407, 'SHR@10': 0.040030513046630134, 'SNDCG@10': 0.02178458581464036}
+2025-10-22 17:54:54,250 - INFO - Epoch 27/200
+2025-10-22 17:55:01,350 - INFO - Training loss: 2.2907159488294377
+2025-10-22 17:58:50,659 - INFO - Validation metrics: {'MHR@5': 0.02757936507936507, 'MNDCG@5': 0.017771984756156878, 'MHR@10': 0.04356995884773662, 'MNDCG@10': 0.02288510250943688, 'SHR@5': 0.025616203582589637, 'SNDCG@5': 0.016752234405061656, 'SHR@10': 0.039152984509653536, 'SNDCG@10': 0.02116348815018046}
+2025-10-22 17:58:50,660 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 17:58:50,660 - INFO - Epoch 28/200
+2025-10-22 17:58:57,728 - INFO - Training loss: 2.2677572386224845
+2025-10-22 18:02:51,493 - INFO - Validation metrics: {'MHR@5': 0.02764366549088769, 'MNDCG@5': 0.01792713880380528, 'MHR@10': 0.04348912404467962, 'MNDCG@10': 0.022997207718022328, 'SHR@5': 0.025536065442470425, 'SNDCG@5': 0.01692724002997255, 'SHR@10': 0.03973160413705129, 'SNDCG@10': 0.021488804736600992}
+2025-10-22 18:02:51,494 - INFO - Epoch 29/200
+2025-10-22 18:02:58,388 - INFO - Training loss: 2.246095445569001
+2025-10-22 18:06:51,631 - INFO - Validation metrics: {'MHR@5': 0.028542034097589656, 'MNDCG@5': 0.01822903396212577, 'MHR@10': 0.044053130511463846, 'MNDCG@10': 0.023220384265763238, 'SHR@5': 0.02651657350435989, 'SNDCG@5': 0.017333929476120565, 'SHR@10': 0.039817137636561174, 'SNDCG@10': 0.02166681882729173}
+2025-10-22 18:06:51,632 - INFO - Epoch 30/200
+2025-10-22 18:06:58,844 - INFO - Training loss: 2.22591340075658
+2025-10-22 18:10:53,983 - INFO - Validation metrics: {'MHR@5': 0.029041740152851252, 'MNDCG@5': 0.01825268224729864, 'MHR@10': 0.04692827748383306, 'MNDCG@10': 0.023965206163609306, 'SHR@5': 0.02613597820724809, 'SNDCG@5': 0.016749312007863778, 'SHR@10': 0.04266536725145666, 'SNDCG@10': 0.022044984450647113}
+2025-10-22 18:14:49,901 - INFO - Test Metrics at epoch 30: {'MHR@5': 0.016247795414462068, 'MNDCG@5': 0.010361241305480906, 'MHR@10': 0.02733869782480895, 'MNDCG@10': 0.013931309446998429, 'SHR@5': 0.013394530636381515, 'SNDCG@5': 0.00898616435771359, 'SHR@10': 0.021358258959176465, 'SNDCG@10': 0.011621206544295945}
+2025-10-22 18:14:49,946 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 18:14:49,946 - INFO - Epoch 31/200
+2025-10-22 18:14:56,756 - INFO - Training loss: 2.2045814138550996
+2025-10-22 18:18:50,361 - INFO - Validation metrics: {'MHR@5': 0.027979864785420343, 'MNDCG@5': 0.018248613491462215, 'MHR@10': 0.0446318342151676, 'MNDCG@10': 0.02355038596971768, 'SHR@5': 0.026299395815598932, 'SNDCG@5': 0.01707405212674432, 'SHR@10': 0.0403817835072554, 'SNDCG@10': 0.02156957373179704}
+2025-10-22 18:18:50,362 - INFO - Epoch 32/200
+2025-10-22 18:18:57,253 - INFO - Training loss: 2.185446382234882
+2025-10-22 18:22:48,973 - INFO - Validation metrics: {'MHR@5': 0.028784538506760722, 'MNDCG@5': 0.01821900494601334, 'MHR@10': 0.04590130805408582, 'MNDCG@10': 0.023695124643383605, 'SHR@5': 0.026931767855813412, 'SNDCG@5': 0.017209720456475196, 'SHR@10': 0.04152911943950498, 'SNDCG@10': 0.021921228837120825}
+2025-10-22 18:22:48,974 - INFO - Epoch 33/200
+2025-10-22 18:22:56,175 - INFO - Training loss: 2.167380583352883
+2025-10-22 18:26:51,178 - INFO - Validation metrics: {'MHR@5': 0.029072971781305107, 'MNDCG@5': 0.01876257300070737, 'MHR@10': 0.045644106407995294, 'MNDCG@10': 0.02406440733956101, 'SHR@5': 0.027356252470171236, 'SNDCG@5': 0.01785775379882069, 'SHR@10': 0.04203249023876068, 'SNDCG@10': 0.022589517874303838}
+2025-10-22 18:31:03,544 - INFO - Test Metrics at epoch 33: {'MHR@5': 0.016859567901234555, 'MNDCG@5': 0.01039141215129535, 'MHR@10': 0.028881907701352166, 'MNDCG@10': 0.014257917682954466, 'SHR@5': 0.013885794031017296, 'SNDCG@5': 0.008879449855415313, 'SHR@10': 0.02358128562601685, 'SNDCG@10': 0.012019018437703399}
+2025-10-22 18:31:03,595 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 18:31:03,595 - INFO - Epoch 34/200
+2025-10-22 18:31:11,347 - INFO - Training loss: 2.14918337454343
+2025-10-22 18:36:04,553 - INFO - Validation metrics: {'MHR@5': 0.0294587742504409, 'MNDCG@5': 0.018608891323880678, 'MHR@10': 0.047299382716049394, 'MNDCG@10': 0.024269724905258333, 'SHR@5': 0.027507425293383393, 'SNDCG@5': 0.01754410533790816, 'SHR@10': 0.04329431029893008, 'SNDCG@10': 0.022567995575161728}
+2025-10-22 18:36:04,554 - INFO - Epoch 35/200
+2025-10-22 18:36:12,403 - INFO - Training loss: 2.131033011654902
+2025-10-22 18:41:05,954 - INFO - Validation metrics: {'MHR@5': 0.03010177836566726, 'MNDCG@5': 0.01987384452428505, 'MHR@10': 0.046094209288653765, 'MNDCG@10': 0.025015887447998125, 'SHR@5': 0.02852292270062181, 'SNDCG@5': 0.018860027593907557, 'SHR@10': 0.04230027016084844, 'SNDCG@10': 0.023319023567627956}
+2025-10-22 18:41:05,955 - INFO - Epoch 36/200
+2025-10-22 18:41:13,836 - INFO - Training loss: 2.1126606790713094
+2025-10-22 18:46:07,088 - INFO - Validation metrics: {'MHR@5': 0.030278145208700785, 'MNDCG@5': 0.01911765677271991, 'MHR@10': 0.04827858612580836, 'MNDCG@10': 0.024960107391619423, 'SHR@5': 0.028092462884296284, 'SNDCG@5': 0.018208180226038276, 'SHR@10': 0.04449542441482008, 'SNDCG@10': 0.023559030038480724}
+2025-10-22 18:50:01,212 - INFO - Test Metrics at epoch 36: {'MHR@5': 0.01775977366255143, 'MNDCG@5': 0.011124127220947818, 'MHR@10': 0.02912257495590831, 'MNDCG@10': 0.014788783671874799, 'SHR@5': 0.01516193142468579, 'SNDCG@5': 0.009803566657317849, 'SHR@10': 0.024397332507389916, 'SNDCG@10': 0.012793596254849837}
+2025-10-22 18:50:01,263 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 18:50:01,263 - INFO - Epoch 37/200
+2025-10-22 18:50:08,295 - INFO - Training loss: 2.0991046162290945
+2025-10-22 18:53:55,559 - INFO - Validation metrics: {'MHR@5': 0.031466784244562056, 'MNDCG@5': 0.019809308832961465, 'MHR@10': 0.048631319811875386, 'MNDCG@10': 0.025301957044216155, 'SHR@5': 0.029761957924754986, 'SNDCG@5': 0.019028390383259874, 'SHR@10': 0.04499061110227205, 'SNDCG@10': 0.023954923531696763}
+2025-10-22 18:53:55,560 - INFO - Epoch 38/200
+2025-10-22 18:54:02,321 - INFO - Training loss: 2.081660080222444
+2025-10-22 18:57:55,497 - INFO - Validation metrics: {'MHR@5': 0.03125918577307466, 'MNDCG@5': 0.02013258870033434, 'MHR@10': 0.048809523809523844, 'MNDCG@10': 0.02581297747694069, 'SHR@5': 0.028981525756556062, 'SNDCG@5': 0.0189282056005912, 'SHR@10': 0.044734430978800754, 'SNDCG@10': 0.02408383249855683}
+2025-10-22 18:57:55,497 - INFO - Epoch 39/200
+2025-10-22 18:58:02,215 - INFO - Training loss: 2.068741583291379
+2025-10-22 19:01:51,959 - INFO - Validation metrics: {'MHR@5': 0.03079254850088184, 'MNDCG@5': 0.020129170334509217, 'MHR@10': 0.049097957084068215, 'MNDCG@10': 0.026010605598015282, 'SHR@5': 0.028577125930291335, 'SNDCG@5': 0.01905089360595407, 'SHR@10': 0.045722639408525986, 'SNDCG@10': 0.024565147419299667}
+2025-10-22 19:05:45,820 - INFO - Test Metrics at epoch 39: {'MHR@5': 0.019077013521457954, 'MNDCG@5': 0.012112274355307494, 'MHR@10': 0.030873383303938864, 'MNDCG@10': 0.01594496550888676, 'SHR@5': 0.016264365602834546, 'SNDCG@5': 0.010640677289468162, 'SHR@10': 0.025659747834864955, 'SNDCG@10': 0.0137227671372267}
+2025-10-22 19:05:45,872 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 19:05:45,872 - INFO - Epoch 40/200
+2025-10-22 19:05:52,730 - INFO - Training loss: 2.0527702723135497
+2025-10-22 19:09:36,406 - INFO - Validation metrics: {'MHR@5': 0.030471046443268663, 'MNDCG@5': 0.019630124244285663, 'MHR@10': 0.04877645502645502, 'MNDCG@10': 0.025510908577568457, 'SHR@5': 0.028251736883129187, 'SNDCG@5': 0.01845097944011028, 'SHR@10': 0.04460342380108847, 'SNDCG@10': 0.02372564680914495}
+2025-10-22 19:09:36,406 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 19:09:36,406 - INFO - Epoch 41/200
+2025-10-22 19:09:43,377 - INFO - Training loss: 2.038156165756993
+2025-10-22 19:13:30,411 - INFO - Validation metrics: {'MHR@5': 0.03238168724279834, 'MNDCG@5': 0.021075306217952398, 'MHR@10': 0.05096083186360964, 'MNDCG@10': 0.027054583521678534, 'SHR@5': 0.03050078985349702, 'SNDCG@5': 0.020052506307647468, 'SHR@10': 0.046707454605372865, 'SNDCG@10': 0.025331000800180997}
+2025-10-22 19:13:30,412 - INFO - Epoch 42/200
+2025-10-22 19:13:37,368 - INFO - Training loss: 2.0239797810602456
+2025-10-22 19:17:22,369 - INFO - Validation metrics: {'MHR@5': 0.03133818342151673, 'MNDCG@5': 0.020224480549558582, 'MHR@10': 0.04922655790711348, 'MNDCG@10': 0.02599947635510836, 'SHR@5': 0.029882403596522434, 'SNDCG@5': 0.019531801860417444, 'SHR@10': 0.04559478451762654, 'SNDCG@10': 0.024671617669447303}
+2025-10-22 19:17:22,369 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 19:17:22,369 - INFO - Epoch 43/200
+2025-10-22 19:17:29,504 - INFO - Training loss: 2.0102457707154686
+2025-10-22 19:21:19,435 - INFO - Validation metrics: {'MHR@5': 0.03254519400352734, 'MNDCG@5': 0.021234205585464808, 'MHR@10': 0.04925962669018226, 'MNDCG@10': 0.02658296984311437, 'SHR@5': 0.03045500934344208, 'SNDCG@5': 0.02025715135352781, 'SHR@10': 0.0455208016516794, 'SNDCG@10': 0.02509963681694223}
+2025-10-22 19:21:19,436 - INFO - Epoch 44/200
+2025-10-22 19:21:26,660 - INFO - Training loss: 1.9964399417685397
+2025-10-22 19:25:18,381 - INFO - Validation metrics: {'MHR@5': 0.03204548794826573, 'MNDCG@5': 0.02065231775950572, 'MHR@10': 0.04956459435626102, 'MNDCG@10': 0.02633859614901092, 'SHR@5': 0.030336845874116728, 'SNDCG@5': 0.019834426177396537, 'SHR@10': 0.04617716196906148, 'SNDCG@10': 0.02502859143507364}
+2025-10-22 19:25:18,382 - INFO - Epoch 45/200
+2025-10-22 19:25:25,294 - INFO - Training loss: 1.9839073293035923
+2025-10-22 19:29:22,970 - INFO - Validation metrics: {'MHR@5': 0.03239822163433276, 'MNDCG@5': 0.020902705850212464, 'MHR@10': 0.05123456790123456, 'MNDCG@10': 0.026937646482891552, 'SHR@5': 0.030177660310591856, 'SNDCG@5': 0.019775417415369045, 'SHR@10': 0.04722817019805006, 'SNDCG@10': 0.025248330032595735}
+2025-10-22 19:33:11,615 - INFO - Test Metrics at epoch 45: {'MHR@5': 0.019141313932980596, 'MNDCG@5': 0.012607644139642313, 'MHR@10': 0.031306951793062913, 'MNDCG@10': 0.01654289069777452, 'SHR@5': 0.017093283528911284, 'SNDCG@5': 0.011509011042616278, 'SHR@10': 0.027222782900404894, 'SNDCG@10': 0.014822431275224623}
+2025-10-22 19:33:11,671 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 19:33:11,671 - INFO - Epoch 46/200
+2025-10-22 19:33:18,797 - INFO - Training loss: 1.9729327569460735
+2025-10-22 19:37:13,498 - INFO - Validation metrics: {'MHR@5': 0.03191688712522044, 'MNDCG@5': 0.020812587877486348, 'MHR@10': 0.049531525573192244, 'MNDCG@10': 0.026511560456763252, 'SHR@5': 0.03031310808410215, 'SNDCG@5': 0.020028582768883797, 'SHR@10': 0.04581495116623463, 'SNDCG@10': 0.025099412802360437}
+2025-10-22 19:37:13,499 - INFO - Epoch 47/200
+2025-10-22 19:37:20,600 - INFO - Training loss: 1.956960447673691
+2025-10-22 19:41:09,369 - INFO - Validation metrics: {'MHR@5': 0.03135471781305114, 'MNDCG@5': 0.019925501760616124, 'MHR@10': 0.049195326278659635, 'MNDCG@10': 0.025636327275383394, 'SHR@5': 0.029531068810969452, 'SNDCG@5': 0.018966449168202427, 'SHR@10': 0.04534149554900016, 'SNDCG@10': 0.02406133801427863}
+2025-10-22 19:41:09,369 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 19:41:09,369 - INFO - Epoch 48/200
+2025-10-22 19:41:16,396 - INFO - Training loss: 1.947013749090653
+2025-10-22 19:45:03,113 - INFO - Validation metrics: {'MHR@5': 0.03316982657260435, 'MNDCG@5': 0.02189862190219441, 'MHR@10': 0.05181327160493827, 'MNDCG@10': 0.027936816583098652, 'SHR@5': 0.031703586458168176, 'SNDCG@5': 0.021092552794454492, 'SHR@10': 0.04811486930291494, 'SNDCG@10': 0.02646096838116266}
+2025-10-22 19:48:53,917 - INFO - Test Metrics at epoch 48: {'MHR@5': 0.02045855379188712, 'MNDCG@5': 0.013076878153632324, 'MHR@10': 0.03341233098177543, 'MNDCG@10': 0.0172782894411043, 'SHR@5': 0.018301839194411446, 'SNDCG@5': 0.011804323293629048, 'SHR@10': 0.029226971972428198, 'SNDCG@10': 0.01536180213657533}
+2025-10-22 19:48:53,967 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 19:48:53,967 - INFO - Epoch 49/200
+2025-10-22 19:49:01,063 - INFO - Training loss: 1.934775819991554
+2025-10-22 19:52:57,534 - INFO - Validation metrics: {'MHR@5': 0.03304306290417401, 'MNDCG@5': 0.021356699659210592, 'MHR@10': 0.04974096119929456, 'MNDCG@10': 0.026737832616970977, 'SHR@5': 0.03137082636386858, 'SNDCG@5': 0.020604492190442636, 'SHR@10': 0.04624441380694653, 'SNDCG@10': 0.025435433534856226}
+2025-10-22 19:52:57,534 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 19:52:57,534 - INFO - Epoch 50/200
+2025-10-22 19:53:04,476 - INFO - Training loss: 1.9220447866610308
+2025-10-22 19:56:54,328 - INFO - Validation metrics: {'MHR@5': 0.03299345972957085, 'MNDCG@5': 0.021558072377510475, 'MHR@10': 0.0508506025867137, 'MNDCG@10': 0.027303463375265537, 'SHR@5': 0.03126064946024735, 'SNDCG@5': 0.020608013072814204, 'SHR@10': 0.04671387325909972, 'SNDCG@10': 0.025632428174293252}
+2025-10-22 19:56:54,328 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-22 19:56:54,328 - INFO - Epoch 51/200
+2025-10-22 19:57:01,355 - INFO - Training loss: 1.9089898217323773
+2025-10-22 20:00:57,196 - INFO - Validation metrics: {'MHR@5': 0.03228615520282187, 'MNDCG@5': 0.020855420491575676, 'MHR@10': 0.04877645502645504, 'MNDCG@10': 0.026156893996411402, 'SHR@5': 0.03036212163998384, 'SNDCG@5': 0.019838223512669763, 'SHR@10': 0.04485929091431268, 'SNDCG@10': 0.02455606209583183}
+2025-10-22 20:00:57,196 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-22 20:00:57,196 - INFO - Epoch 52/200
+2025-10-22 20:01:04,324 - INFO - Training loss: 1.900745852699493
+2025-10-22 20:04:53,451 - INFO - Validation metrics: {'MHR@5': 0.033009994121105245, 'MNDCG@5': 0.021301425426627302, 'MHR@10': 0.05102696942974723, 'MNDCG@10': 0.027066801751640262, 'SHR@5': 0.03148177534920435, 'SNDCG@5': 0.020581267081312825, 'SHR@10': 0.047610399043663584, 'SNDCG@10': 0.025795930316511857}
+2025-10-22 20:04:53,451 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-22 20:04:53,451 - INFO - Epoch 53/200
+2025-10-22 20:05:00,448 - INFO - Training loss: 1.887287817853789
+2025-10-22 20:08:54,594 - INFO - Validation metrics: {'MHR@5': 0.03304122574955911, 'MNDCG@5': 0.021739596278590907, 'MHR@10': 0.04999816284538507, 'MNDCG@10': 0.027216787198534004, 'SHR@5': 0.031010784821632106, 'SNDCG@5': 0.020679016569124988, 'SHR@10': 0.04645095110655997, 'SNDCG@10': 0.025692306032846588}
+2025-10-22 20:08:54,594 - INFO - No improvement this epoch. Early stop counter: 5
+2025-10-22 20:08:54,594 - INFO - Epoch 54/200
+2025-10-22 20:09:01,636 - INFO - Training loss: 1.8787776171828114
+2025-10-22 20:12:53,541 - INFO - Validation metrics: {'MHR@5': 0.03271972369194593, 'MNDCG@5': 0.02115127358925021, 'MHR@10': 0.05076793062904176, 'MNDCG@10': 0.026998392117157332, 'SHR@5': 0.03106604804719584, 'SNDCG@5': 0.020265374470191024, 'SHR@10': 0.0476394893089668, 'SNDCG@10': 0.025633691112541955}
+2025-10-22 20:12:53,542 - INFO - No improvement this epoch. Early stop counter: 6
+2025-10-22 20:12:53,542 - INFO - Epoch 55/200
+2025-10-22 20:13:00,427 - INFO - Training loss: 1.8678423292810025
+2025-10-22 20:16:49,056 - INFO - Validation metrics: {'MHR@5': 0.03289792768959435, 'MNDCG@5': 0.021326682359525506, 'MHR@10': 0.05096266901822459, 'MNDCG@10': 0.027156410226186967, 'SHR@5': 0.030928630170723923, 'SNDCG@5': 0.020225309362775872, 'SHR@10': 0.04711842230348203, 'SNDCG@10': 0.025486067744037635}
+2025-10-22 20:16:49,056 - INFO - No improvement this epoch. Early stop counter: 7
+2025-10-22 20:16:49,056 - INFO - Epoch 56/200
+2025-10-22 20:16:56,115 - INFO - Training loss: 1.8561292034287693
+2025-10-22 20:20:47,099 - INFO - Validation metrics: {'MHR@5': 0.031916887125220464, 'MNDCG@5': 0.021194445582606716, 'MHR@10': 0.05134847148736039, 'MNDCG@10': 0.02747079115122635, 'SHR@5': 0.02999480487422097, 'SNDCG@5': 0.02022660547921115, 'SHR@10': 0.04745327704658648, 'SNDCG@10': 0.025911789679356395}
+2025-10-22 20:20:47,100 - INFO - No improvement this epoch. Early stop counter: 8
+2025-10-22 20:20:47,100 - INFO - Epoch 57/200
+2025-10-22 20:20:54,184 - INFO - Training loss: 1.8454722752118244
+2025-10-22 20:24:59,015 - INFO - Validation metrics: {'MHR@5': 0.033717298647854235, 'MNDCG@5': 0.021924366582072086, 'MHR@10': 0.05166997354497355, 'MNDCG@10': 0.02768287165665559, 'SHR@5': 0.032059563886859384, 'SNDCG@5': 0.02097692613080276, 'SHR@10': 0.04786803523844648, 'SNDCG@10': 0.026075466556334807}
+2025-10-22 20:29:06,746 - INFO - Test Metrics at epoch 57: {'MHR@5': 0.021020723104056428, 'MNDCG@5': 0.013866618070400941, 'MHR@10': 0.03296222810111699, 'MNDCG@10': 0.017684943518939768, 'SHR@5': 0.019266593345274457, 'SNDCG@5': 0.012849339734122786, 'SHR@10': 0.029079000765906884, 'SNDCG@10': 0.016034304225007446}
+2025-10-22 20:29:06,800 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 20:29:06,800 - INFO - Epoch 58/200
+2025-10-22 20:29:14,154 - INFO - Training loss: 1.8355374422819255
+2025-10-22 20:33:21,829 - INFO - Validation metrics: {'MHR@5': 0.03410126396237508, 'MNDCG@5': 0.02171760886093505, 'MHR@10': 0.051782039976484395, 'MNDCG@10': 0.02740769416053438, 'SHR@5': 0.03232409495133612, 'SNDCG@5': 0.02082379211608195, 'SHR@10': 0.04805783871023138, 'SNDCG@10': 0.025913289234959735}
+2025-10-22 20:33:21,830 - INFO - Epoch 59/200
+2025-10-22 20:33:29,391 - INFO - Training loss: 1.8234974698647441
+2025-10-22 20:37:36,831 - INFO - Validation metrics: {'MHR@5': 0.034793871252204595, 'MNDCG@5': 0.02225357097829613, 'MHR@10': 0.05146053791887127, 'MNDCG@10': 0.02764080170585534, 'SHR@5': 0.032852181561302145, 'SNDCG@5': 0.021239913285593687, 'SHR@10': 0.04748509578142263, 'SNDCG@10': 0.026012475300723852}
+2025-10-22 20:37:36,832 - INFO - Epoch 60/200
+2025-10-22 20:37:44,142 - INFO - Training loss: 1.8152013051443259
+2025-10-22 20:41:38,516 - INFO - Validation metrics: {'MHR@5': 0.03352439741328632, 'MNDCG@5': 0.02195435733605784, 'MHR@10': 0.050898368606701945, 'MNDCG@10': 0.027541454494129456, 'SHR@5': 0.03176811311146627, 'SNDCG@5': 0.021119893244427, 'SHR@10': 0.047273623992701026, 'SNDCG@10': 0.026169986283562898}
+2025-10-22 20:45:34,260 - INFO - Test Metrics at epoch 60: {'MHR@5': 0.02164902998236331, 'MNDCG@5': 0.013708910414758396, 'MHR@10': 0.03403880070546739, 'MNDCG@10': 0.0176618064353853, 'SHR@5': 0.019897939467747996, 'SNDCG@5': 0.012629109279814633, 'SHR@10': 0.02958733540536984, 'SNDCG@10': 0.015752385882050808}
+2025-10-22 20:45:34,306 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 20:45:34,306 - INFO - Epoch 61/200
+2025-10-22 20:45:41,392 - INFO - Training loss: 1.8026622540457955
+2025-10-22 20:49:36,075 - INFO - Validation metrics: {'MHR@5': 0.03437500000000002, 'MNDCG@5': 0.0221416952761827, 'MHR@10': 0.05149360670194005, 'MNDCG@10': 0.02764510727533391, 'SHR@5': 0.03278373706960762, 'SNDCG@5': 0.021392283210235567, 'SHR@10': 0.048080791005726944, 'SNDCG@10': 0.02636496941441197}
+2025-10-22 20:49:36,076 - INFO - Epoch 62/200
+2025-10-22 20:49:42,953 - INFO - Training loss: 1.7957923965081157
+2025-10-22 20:53:35,830 - INFO - Validation metrics: {'MHR@5': 0.03342702821869489, 'MNDCG@5': 0.021494041184919085, 'MHR@10': 0.05117026748971193, 'MNDCG@10': 0.027232974650487973, 'SHR@5': 0.0317039910138996, 'SNDCG@5': 0.020753987081536238, 'SHR@10': 0.0479664950820182, 'SNDCG@10': 0.02607253381191302}
+2025-10-22 20:53:35,831 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 20:53:35,831 - INFO - Epoch 63/200
+2025-10-22 20:53:42,886 - INFO - Training loss: 1.786388802128797
+2025-10-22 20:57:35,439 - INFO - Validation metrics: {'MHR@5': 0.034567901234567905, 'MNDCG@5': 0.022326884797959176, 'MHR@10': 0.05109126984126986, 'MNDCG@10': 0.027626386445236396, 'SHR@5': 0.03316086648889808, 'SNDCG@5': 0.021601921244397974, 'SHR@10': 0.04781718588966491, 'SNDCG@10': 0.026361393320763635}
+2025-10-22 21:01:27,713 - INFO - Test Metrics at epoch 63: {'MHR@5': 0.020717592592592586, 'MNDCG@5': 0.013715862851506808, 'MHR@10': 0.033638300999412125, 'MNDCG@10': 0.017873420903507437, 'SHR@5': 0.018633937012369893, 'SNDCG@5': 0.012687609494793672, 'SHR@10': 0.028805700337279572, 'SNDCG@10': 0.01605135073315569}
+2025-10-22 21:01:27,761 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 21:01:27,761 - INFO - Epoch 64/200
+2025-10-22 21:01:34,822 - INFO - Training loss: 1.776672859431645
+2025-10-22 21:05:23,575 - INFO - Validation metrics: {'MHR@5': 0.033507863021751946, 'MNDCG@5': 0.021817452596021112, 'MHR@10': 0.05117210464432688, 'MNDCG@10': 0.027515853855618777, 'SHR@5': 0.03220866782834924, 'SNDCG@5': 0.021127271155093837, 'SHR@10': 0.048027686375285004, 'SNDCG@10': 0.02628597711303393}
+2025-10-22 21:05:23,576 - INFO - Epoch 65/200
+2025-10-22 21:05:30,564 - INFO - Training loss: 1.767002537929812
+2025-10-22 21:09:15,977 - INFO - Validation metrics: {'MHR@5': 0.03458443562610232, 'MNDCG@5': 0.022220881561626844, 'MHR@10': 0.052568342151675454, 'MNDCG@10': 0.027998827370951117, 'SHR@5': 0.032716661262427664, 'SNDCG@5': 0.021365214393423038, 'SHR@10': 0.04952549922912635, 'SNDCG@10': 0.026791210260433868}
+2025-10-22 21:09:15,978 - INFO - Epoch 66/200
+2025-10-22 21:09:22,730 - INFO - Training loss: 1.7576684385704595
+2025-10-22 21:13:08,997 - INFO - Validation metrics: {'MHR@5': 0.03264072604350385, 'MNDCG@5': 0.02146727545050804, 'MHR@10': 0.04921002351557907, 'MNDCG@10': 0.026756873398978538, 'SHR@5': 0.030659500321800388, 'SNDCG@5': 0.02056878042084953, 'SHR@10': 0.04582232433851997, 'SNDCG@10': 0.025435202774288106}
+2025-10-22 21:13:08,997 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 21:13:08,997 - INFO - Epoch 67/200
+2025-10-22 21:13:15,723 - INFO - Training loss: 1.748822468619107
+2025-10-22 21:17:05,091 - INFO - Validation metrics: {'MHR@5': 0.03395796590241036, 'MNDCG@5': 0.02257175466649679, 'MHR@10': 0.0525352733686067, 'MNDCG@10': 0.028588452496467003, 'SHR@5': 0.032012527543911956, 'SNDCG@5': 0.021508555909309165, 'SHR@10': 0.04904629421448365, 'SNDCG@10': 0.027037362943041255}
+2025-10-22 21:17:05,092 - INFO - Epoch 68/200
+2025-10-22 21:17:11,827 - INFO - Training loss: 1.7401062509867067
+2025-10-22 21:21:00,900 - INFO - Validation metrics: {'MHR@5': 0.03376506466784245, 'MNDCG@5': 0.02233777143440208, 'MHR@10': 0.05179857436801883, 'MNDCG@10': 0.028110003281850576, 'SHR@5': 0.03189410749620356, 'SNDCG@5': 0.021337830626832904, 'SHR@10': 0.047963777803753285, 'SNDCG@10': 0.026512323758206897}
+2025-10-22 21:21:00,901 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 21:21:00,901 - INFO - Epoch 69/200
+2025-10-22 21:21:07,659 - INFO - Training loss: 1.7301847088936322
+2025-10-22 21:24:51,573 - INFO - Validation metrics: {'MHR@5': 0.03551771017048797, 'MNDCG@5': 0.023487306702383987, 'MHR@10': 0.05277961493239271, 'MNDCG@10': 0.028985793202279616, 'SHR@5': 0.03368938097432517, 'SNDCG@5': 0.022414776568704626, 'SHR@10': 0.04950116749740333, 'SNDCG@10': 0.027475013263483856}
+2025-10-22 21:28:37,249 - INFO - Test Metrics at epoch 69: {'MHR@5': 0.022821134626690172, 'MNDCG@5': 0.014337046184748707, 'MHR@10': 0.0350033068783069, 'MNDCG@10': 0.01823217971347183, 'SHR@5': 0.020873961526221663, 'SNDCG@5': 0.013401804345888058, 'SHR@10': 0.030590722496350507, 'SNDCG@10': 0.01656533165297909}
+2025-10-22 21:28:37,296 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 21:28:37,296 - INFO - Epoch 70/200
+2025-10-22 21:28:44,074 - INFO - Training loss: 1.7229954803456142
+2025-10-22 21:32:28,703 - INFO - Validation metrics: {'MHR@5': 0.03567754262198709, 'MNDCG@5': 0.023887824291321635, 'MHR@10': 0.05173427395649617, 'MNDCG@10': 0.02911039331120203, 'SHR@5': 0.033513973736472635, 'SNDCG@5': 0.022737487105281857, 'SHR@10': 0.048064111759625376, 'SNDCG@10': 0.027506587362116933}
+2025-10-22 21:32:28,704 - INFO - Epoch 71/200
+2025-10-22 21:32:35,461 - INFO - Training loss: 1.7136144811214682
+2025-10-22 21:36:19,625 - INFO - Validation metrics: {'MHR@5': 0.03575837742504409, 'MNDCG@5': 0.02340248072174723, 'MHR@10': 0.0527943121693122, 'MNDCG@10': 0.028841757471209317, 'SHR@5': 0.03374928344910795, 'SNDCG@5': 0.022330864559123132, 'SHR@10': 0.0491659989994502, 'SNDCG@10': 0.027281431349402908}
+2025-10-22 21:36:19,625 - INFO - Epoch 72/200
+2025-10-22 21:36:26,650 - INFO - Training loss: 1.7050896696538234
+2025-10-22 21:40:13,970 - INFO - Validation metrics: {'MHR@5': 0.03325066137566139, 'MNDCG@5': 0.021285308864219865, 'MHR@10': 0.05126763668430335, 'MNDCG@10': 0.02707798644970206, 'SHR@5': 0.03117807095978285, 'SNDCG@5': 0.020235059405990533, 'SHR@10': 0.04757300148227254, 'SNDCG@10': 0.025527589899586964}
+2025-10-22 21:40:13,970 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 21:40:13,970 - INFO - Epoch 73/200
+2025-10-22 21:40:20,956 - INFO - Training loss: 1.6975205956890596
+2025-10-22 21:44:08,443 - INFO - Validation metrics: {'MHR@5': 0.033812830687830704, 'MNDCG@5': 0.022266027597884926, 'MHR@10': 0.05101043503821285, 'MNDCG@10': 0.027792408659490113, 'SHR@5': 0.031715658280004694, 'SNDCG@5': 0.021257485251532055, 'SHR@10': 0.0473916915614467, 'SNDCG@10': 0.02632003451231177}
+2025-10-22 21:44:08,443 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-22 21:44:08,443 - INFO - Epoch 74/200
+2025-10-22 21:44:15,329 - INFO - Training loss: 1.6885899864761522
+2025-10-22 21:47:58,197 - INFO - Validation metrics: {'MHR@5': 0.03405533509700177, 'MNDCG@5': 0.021729482333892575, 'MHR@10': 0.05142746913580246, 'MNDCG@10': 0.027262659837656866, 'SHR@5': 0.03199884289822131, 'SNDCG@5': 0.02055857664664533, 'SHR@10': 0.047466391386410636, 'SNDCG@10': 0.025504593177901887}
+2025-10-22 21:47:58,197 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-22 21:47:58,198 - INFO - Epoch 75/200
+2025-10-22 21:48:04,884 - INFO - Training loss: 1.6783924675520572
+2025-10-22 21:51:43,976 - INFO - Validation metrics: {'MHR@5': 0.03360339506172843, 'MNDCG@5': 0.021521665444770847, 'MHR@10': 0.05260141093474428, 'MNDCG@10': 0.027613581016821386, 'SHR@5': 0.031783669944644835, 'SNDCG@5': 0.020493423861404073, 'SHR@10': 0.04913173944829262, 'SNDCG@10': 0.026083208286518188}
+2025-10-22 21:51:43,976 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-22 21:51:43,976 - INFO - Epoch 76/200
+2025-10-22 21:51:50,702 - INFO - Training loss: 1.6717752051753039
+2025-10-22 21:55:32,215 - INFO - Validation metrics: {'MHR@5': 0.034375, 'MNDCG@5': 0.022804018346872876, 'MHR@10': 0.05348508230452677, 'MNDCG@10': 0.028968948261502942, 'SHR@5': 0.03245221043467956, 'SNDCG@5': 0.021679685893856687, 'SHR@10': 0.04994238940516316, 'SNDCG@10': 0.027337268484314635}
+2025-10-22 21:55:32,216 - INFO - Epoch 77/200
+2025-10-22 21:55:39,075 - INFO - Training loss: 1.6633917959042768
+2025-10-22 21:59:26,588 - INFO - Validation metrics: {'MHR@5': 0.03529174015285129, 'MNDCG@5': 0.022252674478579877, 'MHR@10': 0.05314704585537918, 'MNDCG@10': 0.02797285410243111, 'SHR@5': 0.033421883897804046, 'SNDCG@5': 0.02113154234673223, 'SHR@10': 0.05007927876124702, 'SNDCG@10': 0.0264853872257412}
+2025-10-22 21:59:26,589 - INFO - Epoch 78/200
+2025-10-22 21:59:33,487 - INFO - Training loss: 1.653322789256133
+2025-10-22 22:03:17,843 - INFO - Validation metrics: {'MHR@5': 0.03371729864785421, 'MNDCG@5': 0.02204869973575109, 'MHR@10': 0.05049786890064669, 'MNDCG@10': 0.027493392165318282, 'SHR@5': 0.03197800429017669, 'SNDCG@5': 0.021079682123286814, 'SHR@10': 0.04723615296523317, 'SNDCG@10': 0.026059009312857345}
+2025-10-22 22:03:17,843 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 22:03:17,843 - INFO - Epoch 79/200
+2025-10-22 22:03:25,054 - INFO - Training loss: 1.6496101677750743
+2025-10-22 22:07:18,542 - INFO - Validation metrics: {'MHR@5': 0.032897927689594375, 'MNDCG@5': 0.02127600289666229, 'MHR@10': 0.0511390358612581, 'MNDCG@10': 0.027174444947045906, 'SHR@5': 0.031386816350360384, 'SNDCG@5': 0.02049081982109839, 'SHR@10': 0.048318303652960096, 'SNDCG@10': 0.02598718969369593}
+2025-10-22 22:07:18,542 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-22 22:07:18,542 - INFO - Epoch 80/200
+2025-10-22 22:07:25,636 - INFO - Training loss: 1.6383187517773505
+2025-10-22 22:11:13,707 - INFO - Validation metrics: {'MHR@5': 0.03411963550852441, 'MNDCG@5': 0.022434187197235313, 'MHR@10': 0.052296443268665505, 'MNDCG@10': 0.02827648406700179, 'SHR@5': 0.03255897442894028, 'SNDCG@5': 0.021617193210159126, 'SHR@10': 0.048966586644129166, 'SNDCG@10': 0.026927167598523507}
+2025-10-22 22:11:13,708 - INFO - Epoch 81/200
+2025-10-22 22:11:20,780 - INFO - Training loss: 1.6313811820312585
+2025-10-22 22:15:09,795 - INFO - Validation metrics: {'MHR@5': 0.035067607289829536, 'MNDCG@5': 0.022877205894364826, 'MHR@10': 0.05197494121105233, 'MNDCG@10': 0.0283309771352269, 'SHR@5': 0.03328638703760328, 'SNDCG@5': 0.021946260456077324, 'SHR@10': 0.04904562216669903, 'SNDCG@10': 0.027037683371016558}
+2025-10-22 22:18:58,544 - INFO - Test Metrics at epoch 81: {'MHR@5': 0.02182539682539682, 'MNDCG@5': 0.013866798735143638, 'MHR@10': 0.03298059964726632, 'MNDCG@10': 0.017475344939832847, 'SHR@5': 0.01984160151698041, 'SNDCG@5': 0.012914310163355865, 'SHR@10': 0.028850691794520624, 'SNDCG@10': 0.015897304894604163}
+2025-10-22 22:18:58,596 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 22:18:58,596 - INFO - Epoch 82/200
+2025-10-22 22:19:05,412 - INFO - Training loss: 1.6252170980975615
+2025-10-22 22:22:56,054 - INFO - Validation metrics: {'MHR@5': 0.0346634332745444, 'MNDCG@5': 0.022627646333238643, 'MHR@10': 0.05308274544385656, 'MNDCG@10': 0.028585029676639666, 'SHR@5': 0.03295376859261314, 'SNDCG@5': 0.021625068908303242, 'SHR@10': 0.04970180715579762, 'SNDCG@10': 0.027063721624136776}
+2025-10-22 22:22:56,055 - INFO - Epoch 83/200
+2025-10-22 22:23:02,895 - INFO - Training loss: 1.6153134254103931
+2025-10-22 22:26:40,731 - INFO - Validation metrics: {'MHR@5': 0.03493716931216932, 'MNDCG@5': 0.022540035037035812, 'MHR@10': 0.053885582010582016, 'MNDCG@10': 0.02859683580078062, 'SHR@5': 0.03334677930706252, 'SNDCG@5': 0.02171412895650794, 'SHR@10': 0.05079263659791031, 'SNDCG@10': 0.027315468561257085}
+2025-10-22 22:26:40,732 - INFO - Epoch 84/200
+2025-10-22 22:26:47,638 - INFO - Training loss: 1.6074027409100666
+2025-10-22 22:30:37,055 - INFO - Validation metrics: {'MHR@5': 0.03386059670781896, 'MNDCG@5': 0.02202077998220369, 'MHR@10': 0.05316358024691363, 'MNDCG@10': 0.02821194624969594, 'SHR@5': 0.0326525815434692, 'SNDCG@5': 0.02133753386896045, 'SHR@10': 0.05014297922030826, 'SNDCG@10': 0.026976781663469365}
+2025-10-22 22:30:37,055 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 22:30:37,055 - INFO - Epoch 85/200
+2025-10-22 22:30:43,956 - INFO - Training loss: 1.600667856259053
+2025-10-22 22:34:31,982 - INFO - Validation metrics: {'MHR@5': 0.035194370958259856, 'MNDCG@5': 0.02242336164329827, 'MHR@10': 0.05271531452087011, 'MNDCG@10': 0.02810325465551008, 'SHR@5': 0.03360271312300227, 'SNDCG@5': 0.02151629249697967, 'SHR@10': 0.04940072641489379, 'SNDCG@10': 0.026659742292184287}
+2025-10-22 22:34:31,983 - INFO - Epoch 86/200
+2025-10-22 22:34:39,024 - INFO - Training loss: 1.5941388933352252
+2025-10-22 22:38:28,795 - INFO - Validation metrics: {'MHR@5': 0.0353725749559083, 'MNDCG@5': 0.022957987894938324, 'MHR@10': 0.05396825396825397, 'MNDCG@10': 0.028921930759989962, 'SHR@5': 0.03317036886747193, 'SNDCG@5': 0.021751651690603845, 'SHR@10': 0.05066473984696505, 'SNDCG@10': 0.027372382573717186}
+2025-10-22 22:38:28,796 - INFO - Epoch 87/200
+2025-10-22 22:38:35,679 - INFO - Training loss: 1.585904441732268
+2025-10-22 22:42:20,673 - INFO - Validation metrics: {'MHR@5': 0.03453666960611407, 'MNDCG@5': 0.021893218772568297, 'MHR@10': 0.05221560846560848, 'MNDCG@10': 0.02761220660857113, 'SHR@5': 0.03233683366276468, 'SNDCG@5': 0.020829765333314293, 'SHR@10': 0.04881662163523031, 'SNDCG@10': 0.02616334575612284}
+2025-10-22 22:42:20,674 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 22:42:20,674 - INFO - Epoch 88/200
+2025-10-22 22:42:27,548 - INFO - Training loss: 1.5775331784893014
+2025-10-22 22:46:15,198 - INFO - Validation metrics: {'MHR@5': 0.035885141093474446, 'MNDCG@5': 0.02299496560326631, 'MHR@10': 0.05367798353909465, 'MNDCG@10': 0.028724694395401332, 'SHR@5': 0.034205746797770456, 'SNDCG@5': 0.022132074142037016, 'SHR@10': 0.05059978299536392, 'SNDCG@10': 0.027430396822062157}
+2025-10-22 22:46:15,199 - INFO - Epoch 89/200
+2025-10-22 22:46:22,139 - INFO - Training loss: 1.5718551554493398
+2025-10-22 22:50:10,755 - INFO - Validation metrics: {'MHR@5': 0.03456973838918285, 'MNDCG@5': 0.022516732129244217, 'MHR@10': 0.053277483833039416, 'MNDCG@10': 0.02854195919903629, 'SHR@5': 0.03287120348132521, 'SNDCG@5': 0.021635438461141614, 'SHR@10': 0.049862355497554085, 'SNDCG@10': 0.027137595571105823}
+2025-10-22 22:50:10,756 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 22:50:10,756 - INFO - Epoch 90/200
+2025-10-22 22:50:17,617 - INFO - Training loss: 1.5635709396287716
+2025-10-22 22:54:01,554 - INFO - Validation metrics: {'MHR@5': 0.03509883891828338, 'MNDCG@5': 0.023058586742897794, 'MHR@10': 0.05456349206349207, 'MNDCG@10': 0.029318342564696245, 'SHR@5': 0.03333925672147135, 'SNDCG@5': 0.022047156304366426, 'SHR@10': 0.05113704698206802, 'SNDCG@10': 0.027777553563598092}
+2025-10-22 22:57:48,428 - INFO - Test Metrics at epoch 90: {'MHR@5': 0.022356334509112286, 'MNDCG@5': 0.014557810285152073, 'MHR@10': 0.033235964138741914, 'MNDCG@10': 0.018036723360396478, 'SHR@5': 0.020298430217702945, 'SNDCG@5': 0.013426879057742291, 'SHR@10': 0.03009253186424198, 'SNDCG@10': 0.016561617375107186}
+2025-10-22 22:57:48,473 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 22:57:48,473 - INFO - Epoch 91/200
+2025-10-22 22:57:55,431 - INFO - Training loss: 1.556451709576825
+2025-10-22 23:01:43,057 - INFO - Validation metrics: {'MHR@5': 0.034455834803057056, 'MNDCG@5': 0.022139206274423118, 'MHR@10': 0.05006246325690775, 'MNDCG@10': 0.027170106107126613, 'SHR@5': 0.03281860662532161, 'SNDCG@5': 0.021240406994272452, 'SHR@10': 0.046956961906508346, 'SNDCG@10': 0.02581105052666712}
+2025-10-22 23:01:43,057 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 23:01:43,057 - INFO - Epoch 92/200
+2025-10-22 23:01:49,820 - INFO - Training loss: 1.5498021834389457
+2025-10-22 23:05:33,062 - INFO - Validation metrics: {'MHR@5': 0.03461750440917111, 'MNDCG@5': 0.022506963347110397, 'MHR@10': 0.053229717813051164, 'MNDCG@10': 0.028468435354268164, 'SHR@5': 0.0331265059309506, 'SNDCG@5': 0.021596393867513525, 'SHR@10': 0.04959308657282765, 'SNDCG@10': 0.02689430377525209}
+2025-10-22 23:05:33,062 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-22 23:05:33,062 - INFO - Epoch 93/200
+2025-10-22 23:05:40,020 - INFO - Training loss: 1.5426604694494321
+2025-10-22 23:09:26,451 - INFO - Validation metrics: {'MHR@5': 0.03437683715461495, 'MNDCG@5': 0.02191670396530699, 'MHR@10': 0.052779614932392735, 'MNDCG@10': 0.027862382443897472, 'SHR@5': 0.03268046121862698, 'SNDCG@5': 0.020923523761292882, 'SHR@10': 0.04983908121674857, 'SNDCG@10': 0.02649064954511238}
+2025-10-22 23:09:26,451 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-22 23:09:26,451 - INFO - Epoch 94/200
+2025-10-22 23:09:33,504 - INFO - Training loss: 1.5347514338999486
+2025-10-22 23:13:18,784 - INFO - Validation metrics: {'MHR@5': 0.03391019988242212, 'MNDCG@5': 0.02248445778081481, 'MHR@10': 0.05118863903586127, 'MNDCG@10': 0.028100127996315116, 'SHR@5': 0.03235291494517061, 'SNDCG@5': 0.021512509696331044, 'SHR@10': 0.04753354414031706, 'SNDCG@10': 0.026468864144858533}
+2025-10-22 23:13:18,784 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-22 23:13:18,784 - INFO - Epoch 95/200
+2025-10-22 23:13:25,867 - INFO - Training loss: 1.528790113646225
+2025-10-22 23:17:01,666 - INFO - Validation metrics: {'MHR@5': 0.034070032333921224, 'MNDCG@5': 0.02255078054406196, 'MHR@10': 0.05208884479717815, 'MNDCG@10': 0.028384140161253322, 'SHR@5': 0.03192200945430201, 'SNDCG@5': 0.021368731116012472, 'SHR@10': 0.04831159588922887, 'SNDCG@10': 0.02667546060597927}
+2025-10-22 23:17:01,666 - INFO - No improvement this epoch. Early stop counter: 5
+2025-10-22 23:17:01,666 - INFO - Epoch 96/200
+2025-10-22 23:17:08,505 - INFO - Training loss: 1.5216286368876195
+2025-10-22 23:20:44,082 - INFO - Validation metrics: {'MHR@5': 0.033877131099353336, 'MNDCG@5': 0.021950699176760017, 'MHR@10': 0.05197494121105233, 'MNDCG@10': 0.027785943989701814, 'SHR@5': 0.03176492871069358, 'SNDCG@5': 0.02090778645086211, 'SHR@10': 0.04853764703607514, 'SNDCG@10': 0.026336938163498427}
+2025-10-22 23:20:44,082 - INFO - No improvement this epoch. Early stop counter: 6
+2025-10-22 23:20:44,082 - INFO - Epoch 97/200
+2025-10-22 23:20:51,146 - INFO - Training loss: 1.5153058287817673
+2025-10-22 23:24:35,057 - INFO - Validation metrics: {'MHR@5': 0.034005731922398606, 'MNDCG@5': 0.022068283539963065, 'MHR@10': 0.051989638447971775, 'MNDCG@10': 0.027882127474375705, 'SHR@5': 0.03274155141810603, 'SNDCG@5': 0.021227536779005667, 'SHR@10': 0.04896889638442163, 'SNDCG@10': 0.026478722727623034}
+2025-10-22 23:24:35,057 - INFO - No improvement this epoch. Early stop counter: 7
+2025-10-22 23:24:35,057 - INFO - Epoch 98/200
+2025-10-22 23:24:42,107 - INFO - Training loss: 1.5093008033390152
+2025-10-22 23:28:23,938 - INFO - Validation metrics: {'MHR@5': 0.03312206055261612, 'MNDCG@5': 0.021452839219213617, 'MHR@10': 0.05170120517342741, 'MNDCG@10': 0.027404362180536757, 'SHR@5': 0.03098360659073652, 'SNDCG@5': 0.020257077172116774, 'SHR@10': 0.048240849188231225, 'SNDCG@10': 0.02579231365776321}
+2025-10-22 23:28:23,938 - INFO - No improvement this epoch. Early stop counter: 8
+2025-10-22 23:28:23,938 - INFO - Epoch 99/200
+2025-10-22 23:28:31,093 - INFO - Training loss: 1.499879801073554
+2025-10-22 23:32:19,052 - INFO - Validation metrics: {'MHR@5': 0.03526050852439742, 'MNDCG@5': 0.023442123553603637, 'MHR@10': 0.052555482069370996, 'MNDCG@10': 0.029027856126529146, 'SHR@5': 0.033718710145864125, 'SNDCG@5': 0.022520219995527554, 'SHR@10': 0.04998005961976324, 'SNDCG@10': 0.027794855351454237}
+2025-10-22 23:36:04,177 - INFO - Test Metrics at epoch 99: {'MHR@5': 0.021535126396237496, 'MNDCG@5': 0.0146818046176172, 'MHR@10': 0.0336199294532628, 'MNDCG@10': 0.01854050299868938, 'SHR@5': 0.019707755445706767, 'SNDCG@5': 0.013653605601888231, 'SHR@10': 0.030297892299457473, 'SNDCG@10': 0.017055821333269813}
+2025-10-22 23:36:04,222 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-22 23:36:04,222 - INFO - Epoch 100/200
+2025-10-22 23:36:10,900 - INFO - Training loss: 1.4932822082295765
+2025-10-22 23:40:07,729 - INFO - Validation metrics: {'MHR@5': 0.03434376837154615, 'MNDCG@5': 0.02197253319250392, 'MHR@10': 0.05171957671957675, 'MNDCG@10': 0.027594127726986252, 'SHR@5': 0.03278242335617036, 'SNDCG@5': 0.021171668468331947, 'SHR@10': 0.04789491613389362, 'SNDCG@10': 0.026139082660590358}
+2025-10-22 23:40:07,729 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-22 23:40:07,729 - INFO - Epoch 101/200
+2025-10-22 23:40:14,648 - INFO - Training loss: 1.4899557396020304
+2025-10-22 23:43:59,152 - INFO - Validation metrics: {'MHR@5': 0.03461566725455616, 'MNDCG@5': 0.022519915401395828, 'MHR@10': 0.05255180776014111, 'MNDCG@10': 0.028317151396203583, 'SHR@5': 0.03313254958458734, 'SNDCG@5': 0.021563963025499785, 'SHR@10': 0.04954507363192872, 'SNDCG@10': 0.026863797793302665}
+2025-10-22 23:43:59,152 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-22 23:43:59,152 - INFO - Epoch 102/200
+2025-10-22 23:44:05,985 - INFO - Training loss: 1.480397770524691
+2025-10-22 23:47:55,007 - INFO - Validation metrics: {'MHR@5': 0.03371729864785421, 'MNDCG@5': 0.02240437676255122, 'MHR@10': 0.05245811287477955, 'MNDCG@10': 0.028420854020331305, 'SHR@5': 0.03205236414323236, 'SNDCG@5': 0.021476364430827902, 'SHR@10': 0.0489292939030647, 'SNDCG@10': 0.026930312236234027}
+2025-10-22 23:47:55,007 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-22 23:47:55,007 - INFO - Epoch 103/200
+2025-10-22 23:48:01,861 - INFO - Training loss: 1.4751338372683391
+2025-10-22 23:51:48,385 - INFO - Validation metrics: {'MHR@5': 0.03329842739564964, 'MNDCG@5': 0.02178157896185531, 'MHR@10': 0.050771604938271604, 'MNDCG@10': 0.027413081499747007, 'SHR@5': 0.031247774711170295, 'SNDCG@5': 0.020763520737942492, 'SHR@10': 0.0470374916195108, 'SNDCG@10': 0.02588299732361699}
+2025-10-22 23:51:48,385 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-22 23:51:48,385 - INFO - Epoch 104/200
+2025-10-22 23:51:55,153 - INFO - Training loss: 1.4689574408131605
+2025-10-22 23:55:44,749 - INFO - Validation metrics: {'MHR@5': 0.03466527042915934, 'MNDCG@5': 0.022731050279804748, 'MHR@10': 0.05301844503233393, 'MNDCG@10': 0.028627263287716025, 'SHR@5': 0.03314539441935192, 'SNDCG@5': 0.022006948760747318, 'SHR@10': 0.05019604455824264, 'SNDCG@10': 0.02752642697878604}
+2025-10-22 23:55:44,750 - INFO - Epoch 105/200
+2025-10-22 23:55:51,622 - INFO - Training loss: 1.4643788457582783
+2025-10-22 23:59:42,740 - INFO - Validation metrics: {'MHR@5': 0.034939006466784245, 'MNDCG@5': 0.022756842577149307, 'MHR@10': 0.05244157848324517, 'MNDCG@10': 0.028363400334705004, 'SHR@5': 0.03350767072826974, 'SNDCG@5': 0.02202979900298193, 'SHR@10': 0.04948316304412435, 'SNDCG@10': 0.02717780996517998}
+2025-10-23 00:03:27,729 - INFO - Test Metrics at epoch 105: {'MHR@5': 0.020124191651969423, 'MNDCG@5': 0.0133952204940466, 'MHR@10': 0.031051587301587295, 'MNDCG@10': 0.016883581312990493, 'SHR@5': 0.01865737730541929, 'SNDCG@5': 0.01265456184587322, 'SHR@10': 0.02804109346236808, 'SNDCG@10': 0.015699521169261516}
+2025-10-23 00:03:27,785 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-23 00:03:27,785 - INFO - Epoch 106/200
+2025-10-23 00:03:34,701 - INFO - Training loss: 1.4575668533421096
+2025-10-23 00:07:10,292 - INFO - Validation metrics: {'MHR@5': 0.03379813345091125, 'MNDCG@5': 0.022107032855433688, 'MHR@10': 0.053341784244562034, 'MNDCG@10': 0.028414239475797895, 'SHR@5': 0.03222299096382232, 'SNDCG@5': 0.021390143250427762, 'SHR@10': 0.05055030875448043, 'SNDCG@10': 0.02732858130650917}
+2025-10-23 00:07:10,293 - INFO - Epoch 107/200
+2025-10-23 00:07:17,132 - INFO - Training loss: 1.4495446249093424
+2025-10-23 00:10:53,493 - INFO - Validation metrics: {'MHR@5': 0.035517710170487965, 'MNDCG@5': 0.022770012948970825, 'MHR@10': 0.05443305408583186, 'MNDCG@10': 0.028892910874420148, 'SHR@5': 0.033914669426242605, 'SNDCG@5': 0.02196297818721308, 'SHR@10': 0.05119424645339586, 'SNDCG@10': 0.027592203415729048}
+2025-10-23 00:10:53,494 - INFO - Epoch 108/200
+2025-10-23 00:11:00,258 - INFO - Training loss: 1.4447306327979659
+2025-10-23 00:14:44,132 - INFO - Validation metrics: {'MHR@5': 0.034536669606114054, 'MNDCG@5': 0.022728393087567994, 'MHR@10': 0.052379115226337467, 'MNDCG@10': 0.028474713076313312, 'SHR@5': 0.033003547111921556, 'SNDCG@5': 0.021932212578467013, 'SHR@10': 0.049333070460095337, 'SNDCG@10': 0.027231403777842014}
+2025-10-23 00:14:44,132 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-23 00:14:44,132 - INFO - Epoch 109/200
+2025-10-23 00:14:50,939 - INFO - Training loss: 1.4387851160997784
+2025-10-23 00:18:36,007 - INFO - Validation metrics: {'MHR@5': 0.03628931510875955, 'MNDCG@5': 0.023286743922751495, 'MHR@10': 0.05404725161669609, 'MNDCG@10': 0.028999180431568003, 'SHR@5': 0.03497020874269493, 'SNDCG@5': 0.022560200127448693, 'SHR@10': 0.05132333597135819, 'SNDCG@10': 0.02786757602037729}
+2025-10-23 00:18:36,008 - INFO - Epoch 110/200
+2025-10-23 00:18:42,860 - INFO - Training loss: 1.4318753101306254
+2025-10-23 00:22:32,950 - INFO - Validation metrics: {'MHR@5': 0.03469833921222811, 'MNDCG@5': 0.022757933417291643, 'MHR@10': 0.05290637860082309, 'MNDCG@10': 0.028632160425727273, 'SHR@5': 0.033464839085749626, 'SNDCG@5': 0.022120575405422976, 'SHR@10': 0.050083665088669495, 'SNDCG@10': 0.027516841989856235}
+2025-10-23 00:22:32,950 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-23 00:22:32,950 - INFO - Epoch 111/200
+2025-10-23 00:22:39,765 - INFO - Training loss: 1.4260719228723195
+2025-10-23 00:26:19,615 - INFO - Validation metrics: {'MHR@5': 0.03415086713697827, 'MNDCG@5': 0.021783458731846256, 'MHR@10': 0.05321318342151677, 'MNDCG@10': 0.027943730861958192, 'SHR@5': 0.032853168571841396, 'SNDCG@5': 0.021093242814027583, 'SHR@10': 0.050286407696803606, 'SNDCG@10': 0.026754966554054564}
+2025-10-23 00:26:19,616 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-23 00:26:19,616 - INFO - Epoch 112/200
+2025-10-23 00:26:26,537 - INFO - Training loss: 1.4183128472813016
+2025-10-23 00:30:06,957 - INFO - Validation metrics: {'MHR@5': 0.03538910934744268, 'MNDCG@5': 0.023004248961985226, 'MHR@10': 0.053325249853027654, 'MNDCG@10': 0.028786116678135694, 'SHR@5': 0.03410160703880754, 'SNDCG@5': 0.02237526985965873, 'SHR@10': 0.05068891012964442, 'SNDCG@10': 0.027746850433395576}
+2025-10-23 00:30:06,958 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-23 00:30:06,958 - INFO - Epoch 113/200
+2025-10-23 00:30:14,251 - INFO - Training loss: 1.4126837193632924
+2025-10-23 00:34:04,495 - INFO - Validation metrics: {'MHR@5': 0.03498677248677249, 'MNDCG@5': 0.021876751526668622, 'MHR@10': 0.053422619047619066, 'MNDCG@10': 0.02778050702594872, 'SHR@5': 0.0334963000824343, 'SNDCG@5': 0.021354365015051446, 'SHR@10': 0.05056628214931721, 'SNDCG@10': 0.02689677751745595}
+2025-10-23 00:34:04,495 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-23 00:34:04,495 - INFO - Epoch 114/200
+2025-10-23 00:34:11,191 - INFO - Training loss: 1.406778924958
+2025-10-23 00:37:58,424 - INFO - Validation metrics: {'MHR@5': 0.035629776601998855, 'MNDCG@5': 0.023251854913796822, 'MHR@10': 0.05292291299235747, 'MNDCG@10': 0.028834088356527808, 'SHR@5': 0.033922967750131164, 'SNDCG@5': 0.02228635932896058, 'SHR@10': 0.05003801144760398, 'SNDCG@10': 0.027507116601674788}
+2025-10-23 00:37:58,424 - INFO - No improvement this epoch. Early stop counter: 5
+2025-10-23 00:37:58,424 - INFO - Epoch 115/200
+2025-10-23 00:38:05,798 - INFO - Training loss: 1.4009198403225265
+2025-10-23 00:41:51,044 - INFO - Validation metrics: {'MHR@5': 0.03440806878306879, 'MNDCG@5': 0.022667789827857793, 'MHR@10': 0.05257017930629046, 'MNDCG@10': 0.028522821011506445, 'SHR@5': 0.03339131804545769, 'SNDCG@5': 0.022168974805347415, 'SHR@10': 0.05010516571413762, 'SNDCG@10': 0.027616567064427562}
+2025-10-23 00:41:51,044 - INFO - No improvement this epoch. Early stop counter: 6
+2025-10-23 00:41:51,044 - INFO - Epoch 116/200
+2025-10-23 00:41:57,805 - INFO - Training loss: 1.394175207148717
+2025-10-23 00:45:42,318 - INFO - Validation metrics: {'MHR@5': 0.03582267783656675, 'MNDCG@5': 0.023194900092965664, 'MHR@10': 0.054063786008230474, 'MNDCG@10': 0.02907637994532551, 'SHR@5': 0.03481315431950615, 'SNDCG@5': 0.022734782909834102, 'SHR@10': 0.05144107917159406, 'SNDCG@10': 0.028146005116887852}
+2025-10-23 00:45:42,319 - INFO - Epoch 117/200
+2025-10-23 00:45:49,335 - INFO - Training loss: 1.3914928396320876
+2025-10-23 00:49:35,059 - INFO - Validation metrics: {'MHR@5': 0.03567754262198709, 'MNDCG@5': 0.023233929851045828, 'MHR@10': 0.053485082304526754, 'MNDCG@10': 0.028960991659250993, 'SHR@5': 0.03453579226483384, 'SNDCG@5': 0.022730717443158757, 'SHR@10': 0.05100345998441901, 'SNDCG@10': 0.02808879263917819}
+2025-10-23 00:53:21,591 - INFO - Test Metrics at epoch 117: {'MHR@5': 0.02039609053497942, 'MNDCG@5': 0.013293494161568779, 'MHR@10': 0.03198118753674312, 'MNDCG@10': 0.016999043382268743, 'SHR@5': 0.018936756452671365, 'SNDCG@5': 0.0126491793799678, 'SHR@10': 0.028587424795101263, 'SNDCG@10': 0.015812751148241908}
+2025-10-23 00:53:21,654 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-23 00:53:21,654 - INFO - Epoch 118/200
+2025-10-23 00:53:28,560 - INFO - Training loss: 1.3861951921239246
+2025-10-23 00:57:15,211 - INFO - Validation metrics: {'MHR@5': 0.036513447971781306, 'MNDCG@5': 0.023554905398014917, 'MHR@10': 0.053068048206937134, 'MNDCG@10': 0.028871713801495693, 'SHR@5': 0.03549316783421008, 'SNDCG@5': 0.023174664072134612, 'SHR@10': 0.050613672407721834, 'SNDCG@10': 0.028099441857547924}
+2025-10-23 00:57:15,212 - INFO - Epoch 119/200
+2025-10-23 00:57:21,926 - INFO - Training loss: 1.378422099118792
+2025-10-23 01:01:12,708 - INFO - Validation metrics: {'MHR@5': 0.033540931804820685, 'MNDCG@5': 0.022154384702866358, 'MHR@10': 0.051622207524985336, 'MNDCG@10': 0.02799412507642215, 'SHR@5': 0.03246917496719642, 'SNDCG@5': 0.02167887283310657, 'SHR@10': 0.04909255191260938, 'SNDCG@10': 0.027098180638109412}
+2025-10-23 01:01:12,708 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-23 01:01:12,708 - INFO - Epoch 120/200
+2025-10-23 01:01:19,613 - INFO - Training loss: 1.3746321654186568
+2025-10-23 01:05:01,699 - INFO - Validation metrics: {'MHR@5': 0.03506760728982953, 'MNDCG@5': 0.022823182241240997, 'MHR@10': 0.05250587889476781, 'MNDCG@10': 0.028398273981736385, 'SHR@5': 0.033790378368973924, 'SNDCG@5': 0.022151804443758544, 'SHR@10': 0.04971639854060918, 'SNDCG@10': 0.02727139713995784}
+2025-10-23 01:05:01,699 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-23 01:05:01,699 - INFO - Epoch 121/200
+2025-10-23 01:05:08,413 - INFO - Training loss: 1.3690769699032745
+2025-10-23 01:08:54,260 - INFO - Validation metrics: {'MHR@5': 0.036465681951793096, 'MNDCG@5': 0.023282825486703584, 'MHR@10': 0.05264917695473254, 'MNDCG@10': 0.02850162200374046, 'SHR@5': 0.035431368095932454, 'SNDCG@5': 0.022834126557110267, 'SHR@10': 0.04994710925257148, 'SNDCG@10': 0.027598411630959562}
+2025-10-23 01:08:54,260 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-23 01:08:54,260 - INFO - Epoch 122/200
+2025-10-23 01:09:01,119 - INFO - Training loss: 1.364112611589485
+2025-10-23 01:12:49,345 - INFO - Validation metrics: {'MHR@5': 0.03575837742504412, 'MNDCG@5': 0.02348222983768448, 'MHR@10': 0.05327748383303939, 'MNDCG@10': 0.029110922390636243, 'SHR@5': 0.034863096045004864, 'SNDCG@5': 0.023074207691820482, 'SHR@10': 0.05047345333103229, 'SNDCG@10': 0.028184193542454248}
+2025-10-23 01:12:49,346 - INFO - Epoch 123/200
+2025-10-23 01:12:56,196 - INFO - Training loss: 1.3592077347153393
+2025-10-23 01:16:41,308 - INFO - Validation metrics: {'MHR@5': 0.03619194591416812, 'MNDCG@5': 0.023314556815483584, 'MHR@10': 0.0536302175191064, 'MNDCG@10': 0.02888796900268717, 'SHR@5': 0.03465546723582835, 'SNDCG@5': 0.022696200830015098, 'SHR@10': 0.05090462010588134, 'SNDCG@10': 0.02792422420674912}
+2025-10-23 01:20:28,362 - INFO - Test Metrics at epoch 123: {'MHR@5': 0.021841931216931204, 'MNDCG@5': 0.014018279622140872, 'MHR@10': 0.03225492357436804, 'MNDCG@10': 0.01739132805342837, 'SHR@5': 0.020406510550278954, 'SNDCG@5': 0.013243253461272237, 'SHR@10': 0.02939794043468157, 'SNDCG@10': 0.016203000564175167}
+2025-10-23 01:20:28,417 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-23 01:20:28,418 - INFO - Epoch 124/200
+2025-10-23 01:20:35,655 - INFO - Training loss: 1.3526975575772078
+2025-10-23 01:24:31,900 - INFO - Validation metrics: {'MHR@5': 0.03376506466784246, 'MNDCG@5': 0.022055470044243863, 'MHR@10': 0.051846340388007096, 'MNDCG@10': 0.02784330394666158, 'SHR@5': 0.032605686360167606, 'SNDCG@5': 0.02156640831318063, 'SHR@10': 0.04916713701541526, 'SNDCG@10': 0.026932444890250224}
+2025-10-23 01:24:31,900 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-23 01:24:31,900 - INFO - Epoch 125/200
+2025-10-23 01:24:38,801 - INFO - Training loss: 1.3453304314746537
+2025-10-23 01:28:16,828 - INFO - Validation metrics: {'MHR@5': 0.03453666960611409, 'MNDCG@5': 0.02262807981335949, 'MHR@10': 0.052570179306290425, 'MNDCG@10': 0.02842493594295063, 'SHR@5': 0.03343042722259618, 'SNDCG@5': 0.02202674401705396, 'SHR@10': 0.05006458667559308, 'SNDCG@10': 0.027403529074547364}
+2025-10-23 01:28:16,828 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-23 01:28:16,828 - INFO - Epoch 126/200
+2025-10-23 01:28:23,562 - INFO - Training loss: 1.3421985843328124
+2025-10-23 01:32:10,062 - INFO - Validation metrics: {'MHR@5': 0.03415086713697827, 'MNDCG@5': 0.022615264877544457, 'MHR@10': 0.05117210464432688, 'MNDCG@10': 0.028110826878745155, 'SHR@5': 0.03340045663908053, 'SNDCG@5': 0.022242333366313337, 'SHR@10': 0.04869958426484418, 'SNDCG@10': 0.027252879028519604}
+2025-10-23 01:32:10,062 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-23 01:32:10,062 - INFO - Epoch 127/200
+2025-10-23 01:32:16,889 - INFO - Training loss: 1.3347584155684742
+2025-10-23 01:36:00,182 - INFO - Validation metrics: {'MHR@5': 0.03391019988242213, 'MNDCG@5': 0.022392859089738648, 'MHR@10': 0.052665711346266915, 'MNDCG@10': 0.02841998238075471, 'SHR@5': 0.03279695626471583, 'SNDCG@5': 0.021871788879409815, 'SHR@10': 0.050120983097609206, 'SNDCG@10': 0.0274762395348249}
+2025-10-23 01:36:00,182 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-23 01:36:00,182 - INFO - Epoch 128/200
+2025-10-23 01:36:07,013 - INFO - Training loss: 1.3301290513416908
+2025-10-23 01:39:43,684 - INFO - Validation metrics: {'MHR@5': 0.03361992945326281, 'MNDCG@5': 0.02281166838912699, 'MHR@10': 0.05162037037037037, 'MNDCG@10': 0.02863161923109457, 'SHR@5': 0.03241816676361141, 'SNDCG@5': 0.022318714354998187, 'SHR@10': 0.04946554006517818, 'SNDCG@10': 0.027856828632348448}
+2025-10-23 01:39:43,685 - INFO - No improvement this epoch. Early stop counter: 5
+2025-10-23 01:39:43,685 - INFO - Epoch 129/200
+2025-10-23 01:39:50,545 - INFO - Training loss: 1.3273369586667536
+2025-10-23 01:43:36,403 - INFO - Validation metrics: {'MHR@5': 0.03325066137566138, 'MNDCG@5': 0.021778926820286433, 'MHR@10': 0.049836493239271036, 'MNDCG@10': 0.027137186439658068, 'SHR@5': 0.031967614107702345, 'SNDCG@5': 0.021186540732043645, 'SHR@10': 0.0475731809951737, 'SNDCG@10': 0.02625543779393526}
+2025-10-23 01:43:36,403 - INFO - No improvement this epoch. Early stop counter: 6
+2025-10-23 01:43:36,403 - INFO - Epoch 130/200
+2025-10-23 01:43:43,172 - INFO - Training loss: 1.3194260210964266
+2025-10-23 01:47:27,955 - INFO - Validation metrics: {'MHR@5': 0.0329456937095826, 'MNDCG@5': 0.021913592857793145, 'MHR@10': 0.05076793062904178, 'MNDCG@10': 0.027605039435047902, 'SHR@5': 0.031565911015682596, 'SNDCG@5': 0.021325807915845745, 'SHR@10': 0.04817366715129388, 'SNDCG@10': 0.026668690604182522}
+2025-10-23 01:47:27,955 - INFO - No improvement this epoch. Early stop counter: 7
+2025-10-23 01:47:27,955 - INFO - Epoch 131/200
+2025-10-23 01:47:34,772 - INFO - Training loss: 1.3177029114195755
+2025-10-23 01:51:24,380 - INFO - Validation metrics: {'MHR@5': 0.03391019988242211, 'MNDCG@5': 0.022270546745122258, 'MHR@10': 0.050029394473838924, 'MNDCG@10': 0.027485522536523848, 'SHR@5': 0.032698362858906836, 'SNDCG@5': 0.021776636812514075, 'SHR@10': 0.04753725010474591, 'SNDCG@10': 0.026627488373558876}
+2025-10-23 01:51:24,380 - INFO - No improvement this epoch. Early stop counter: 8
+2025-10-23 01:51:24,380 - INFO - Epoch 132/200
+2025-10-23 01:51:31,193 - INFO - Training loss: 1.3093727887009776
+2025-10-23 01:55:18,680 - INFO - Validation metrics: {'MHR@5': 0.03492247207524986, 'MNDCG@5': 0.022615613448251692, 'MHR@10': 0.052408509700176374, 'MNDCG@10': 0.028231010871691775, 'SHR@5': 0.03360586157212531, 'SNDCG@5': 0.022037848091088642, 'SHR@10': 0.05025403045357522, 'SNDCG@10': 0.027401737949364742}
+2025-10-23 01:55:18,680 - INFO - No improvement this epoch. Early stop counter: 9
+2025-10-23 01:55:18,680 - INFO - Epoch 133/200
+2025-10-23 01:55:25,409 - INFO - Training loss: 1.3052373365316976
+2025-10-23 01:59:12,997 - INFO - Validation metrics: {'MHR@5': 0.03533950617283951, 'MNDCG@5': 0.02328315916719453, 'MHR@10': 0.05198963844797181, 'MNDCG@10': 0.02867343713002852, 'SHR@5': 0.03455912651720564, 'SNDCG@5': 0.02287089180550164, 'SHR@10': 0.05000333757473388, 'SNDCG@10': 0.027902879322619006}
+2025-10-23 01:59:12,998 - INFO - Epoch 134/200
+2025-10-23 01:59:19,855 - INFO - Training loss: 1.2995288791603217
+2025-10-23 02:03:09,556 - INFO - Validation metrics: {'MHR@5': 0.035596707818930054, 'MNDCG@5': 0.023020735517855898, 'MHR@10': 0.05091306584362141, 'MNDCG@10': 0.027952002043011702, 'SHR@5': 0.0345257035001589, 'SNDCG@5': 0.02253447896027127, 'SHR@10': 0.04892469315973969, 'SNDCG@10': 0.027188869829577193}
+2025-10-23 02:03:09,557 - INFO - Epoch 135/200
+2025-10-23 02:03:16,397 - INFO - Training loss: 1.2972273879877017
+2025-10-23 02:07:03,813 - INFO - Validation metrics: {'MHR@5': 0.03744488536155205, 'MNDCG@5': 0.024225692393958047, 'MHR@10': 0.05379004997060554, 'MNDCG@10': 0.029453931655259506, 'SHR@5': 0.03631049667062964, 'SNDCG@5': 0.02365287852821707, 'SHR@10': 0.051226564588803224, 'SNDCG@10': 0.02846302414862407}
+2025-10-23 02:10:50,933 - INFO - Test Metrics at epoch 135: {'MHR@5': 0.022868900646678413, 'MNDCG@5': 0.014857118836469436, 'MHR@10': 0.03172398589065257, 'MNDCG@10': 0.017656928690662724, 'SHR@5': 0.02149831350068992, 'SNDCG@5': 0.014134069551342675, 'SHR@10': 0.029109293365909013, 'SNDCG@10': 0.016571304206746455}
+2025-10-23 02:10:50,979 - INFO - Best model saved to ./ckpt/tiger_3.pth
+2025-10-23 02:10:50,979 - INFO - Epoch 136/200
+2025-10-23 02:10:57,893 - INFO - Training loss: 1.2910784163288564
+2025-10-23 02:14:42,906 - INFO - Validation metrics: {'MHR@5': 0.034360302763080566, 'MNDCG@5': 0.022855685519228612, 'MHR@10': 0.050529100529100555, 'MNDCG@10': 0.02806457417307175, 'SHR@5': 0.0331615217596247, 'SNDCG@5': 0.022303402502635596, 'SHR@10': 0.048085473144762296, 'SNDCG@10': 0.027161407491494663}
+2025-10-23 02:14:42,906 - INFO - No improvement this epoch. Early stop counter: 1
+2025-10-23 02:14:42,906 - INFO - Epoch 137/200
+2025-10-23 02:14:49,825 - INFO - Training loss: 1.2860104198562365
+2025-10-23 02:18:29,080 - INFO - Validation metrics: {'MHR@5': 0.035758377425044105, 'MNDCG@5': 0.022868937393105006, 'MHR@10': 0.05102513227513228, 'MNDCG@10': 0.027813326145006284, 'SHR@5': 0.03462580217873874, 'SNDCG@5': 0.022283602278290193, 'SHR@10': 0.04869119286869328, 'SNDCG@10': 0.026888537520152297}
+2025-10-23 02:18:29,080 - INFO - No improvement this epoch. Early stop counter: 2
+2025-10-23 02:18:29,080 - INFO - Epoch 138/200
+2025-10-23 02:18:36,023 - INFO - Training loss: 1.280172370665566
+2025-10-23 02:22:21,177 - INFO - Validation metrics: {'MHR@5': 0.034777336860670215, 'MNDCG@5': 0.023028388977009883, 'MHR@10': 0.05207047325102884, 'MNDCG@10': 0.028592664263317642, 'SHR@5': 0.0335143122814288, 'SNDCG@5': 0.022309758905526163, 'SHR@10': 0.049579155583129954, 'SNDCG@10': 0.02749236710728291}
+2025-10-23 02:22:21,177 - INFO - No improvement this epoch. Early stop counter: 3
+2025-10-23 02:22:21,177 - INFO - Epoch 139/200
+2025-10-23 02:22:28,135 - INFO - Training loss: 1.2768197805521875
+2025-10-23 02:26:16,261 - INFO - Validation metrics: {'MHR@5': 0.034600970017636706, 'MNDCG@5': 0.022897586598233443, 'MHR@10': 0.05133193709582602, 'MNDCG@10': 0.02830791832417096, 'SHR@5': 0.03374883430234989, 'SNDCG@5': 0.022383282151914322, 'SHR@10': 0.04896998775842749, 'SNDCG@10': 0.027370543211128126}
+2025-10-23 02:26:16,261 - INFO - No improvement this epoch. Early stop counter: 4
+2025-10-23 02:26:16,261 - INFO - Epoch 140/200
+2025-10-23 02:26:23,015 - INFO - Training loss: 1.273193944765869
+2025-10-23 02:30:01,837 - INFO - Validation metrics: {'MHR@5': 0.03439153439153439, 'MNDCG@5': 0.022394457266419282, 'MHR@10': 0.05268040858318638, 'MNDCG@10': 0.028271792550201708, 'SHR@5': 0.03339451265447156, 'SNDCG@5': 0.02195050656493379, 'SHR@10': 0.0502931872882919, 'SNDCG@10': 0.02743311471005676}
+2025-10-23 02:30:01,837 - INFO - No improvement this epoch. Early stop counter: 5
+2025-10-23 02:30:01,837 - INFO - Epoch 141/200
+2025-10-23 02:30:08,951 - INFO - Training loss: 1.2672090383881298
+2025-10-23 02:33:55,256 - INFO - Validation metrics: {'MHR@5': 0.0351796737213404, 'MNDCG@5': 0.022592555389216104, 'MHR@10': 0.05285861258083482, 'MNDCG@10': 0.02832894652652221, 'SHR@5': 0.03412484381393366, 'SNDCG@5': 0.02204674588200921, 'SHR@10': 0.05076576203925872, 'SNDCG@10': 0.027467590113101008}
+2025-10-23 02:33:55,256 - INFO - No improvement this epoch. Early stop counter: 6
+2025-10-23 02:33:55,256 - INFO - Epoch 142/200
+2025-10-23 02:34:01,946 - INFO - Training loss: 1.2638672423762316
+2025-10-23 02:37:48,516 - INFO - Validation metrics: {'MHR@5': 0.033814667842445634, 'MNDCG@5': 0.022310787511540475, 'MHR@10': 0.05203924162257497, 'MNDCG@10': 0.02819446994991926, 'SHR@5': 0.032799329221884506, 'SNDCG@5': 0.021827140617952837, 'SHR@10': 0.04930139261196959, 'SNDCG@10': 0.027227667379839143}
+2025-10-23 02:37:48,516 - INFO - No improvement this epoch. Early stop counter: 7
+2025-10-23 02:37:48,516 - INFO - Epoch 143/200
+2025-10-23 02:37:55,383 - INFO - Training loss: 1.2591694953055355
+2025-10-23 02:41:43,517 - INFO - Validation metrics: {'MHR@5': 0.03471119929453263, 'MNDCG@5': 0.022472251771850898, 'MHR@10': 0.05300191064079954, 'MNDCG@10': 0.02832293746599462, 'SHR@5': 0.03340662208534943, 'SNDCG@5': 0.021816921344590418, 'SHR@10': 0.050401025945875824, 'SNDCG@10': 0.027288278546934695}
+2025-10-23 02:41:43,517 - INFO - No improvement this epoch. Early stop counter: 8
+2025-10-23 02:41:43,517 - INFO - Epoch 144/200
+2025-10-23 02:41:50,802 - INFO - Training loss: 1.2515475596795536
+2025-10-23 02:45:37,507 - INFO - Validation metrics: {'MHR@5': 0.036208480305702534, 'MNDCG@5': 0.02335543724607112, 'MHR@10': 0.04966012639623753, 'MNDCG@10': 0.02766568541565281, 'SHR@5': 0.03510471598087195, 'SNDCG@5': 0.02276831244149036, 'SHR@10': 0.0476042958295989, 'SNDCG@10': 0.02678940855530789}
+2025-10-23 02:45:37,507 - INFO - No improvement this epoch. Early stop counter: 9
+2025-10-23 02:45:37,507 - INFO - Epoch 145/200
+2025-10-23 02:45:44,233 - INFO - Training loss: 1.2501054782441208
+2025-10-23 02:49:36,393 - INFO - Validation metrics: {'MHR@5': 0.035277042915931804, 'MNDCG@5': 0.023247256342475306, 'MHR@10': 0.05073669900058792, 'MNDCG@10': 0.028262807506460444, 'SHR@5': 0.034290447639857224, 'SNDCG@5': 0.022608418877653507, 'SHR@10': 0.04839048798947462, 'SNDCG@10': 0.02719868658441293}
+2025-10-23 02:49:36,393 - INFO - No improvement this epoch. Early stop counter: 10
+2025-10-23 02:49:36,393 - INFO - Epoch 146/200
+2025-10-23 02:49:43,315 - INFO - Training loss: 1.2431988729444963
+2025-10-23 02:53:36,368 - INFO - Validation metrics: {'MHR@5': 0.03578960905349797, 'MNDCG@5': 0.023518109960699467, 'MHR@10': 0.05211823927101707, 'MNDCG@10': 0.02879722386279475, 'SHR@5': 0.034740369746346124, 'SNDCG@5': 0.022975968909483266, 'SHR@10': 0.050008280361244266, 'SNDCG@10': 0.02792585186876308}
+2025-10-23 02:53:36,368 - INFO - No improvement this epoch. Early stop counter: 11
+2025-10-23 02:53:36,368 - INFO - Epoch 147/200
+2025-10-23 02:53:43,327 - INFO - Training loss: 1.239172899523261
+2025-10-23 02:57:33,982 - INFO - Validation metrics: {'MHR@5': 0.034005731922398585, 'MNDCG@5': 0.022881645232456095, 'MHR@10': 0.051122501469723684, 'MNDCG@10': 0.028329662954352214, 'SHR@5': 0.032958834509848975, 'SNDCG@5': 0.022482373361374736, 'SHR@10': 0.04880817389757982, 'SNDCG@10': 0.02759160669338508}
+2025-10-23 02:57:33,982 - INFO - No improvement this epoch. Early stop counter: 12
+2025-10-23 02:57:33,982 - INFO - Epoch 148/200
+2025-10-23 02:57:40,762 - INFO - Training loss: 1.2371341516185739
+2025-10-23 03:01:29,298 - INFO - Validation metrics: {'MHR@5': 0.03374853027630807, 'MNDCG@5': 0.02219654645080435, 'MHR@10': 0.051524838330393924, 'MNDCG@10': 0.02793707549714968, 'SHR@5': 0.03292612457930157, 'SNDCG@5': 0.021813911840233284, 'SHR@10': 0.04938670122748974, 'SNDCG@10': 0.027187174708500173}
+2025-10-23 03:01:29,299 - INFO - No improvement this epoch. Early stop counter: 13
+2025-10-23 03:01:29,299 - INFO - Epoch 149/200
+2025-10-23 03:01:36,312 - INFO - Training loss: 1.228800546523579
+2025-10-23 03:05:21,148 - INFO - Validation metrics: {'MHR@5': 0.03517783656672546, 'MNDCG@5': 0.023028294281992292, 'MHR@10': 0.05187757201646092, 'MNDCG@10': 0.028405516059667044, 'SHR@5': 0.03398633406368556, 'SNDCG@5': 0.02252137833972844, 'SHR@10': 0.04937833157416779, 'SNDCG@10': 0.02752899741959474}
+2025-10-23 03:05:21,148 - INFO - No improvement this epoch. Early stop counter: 14
+2025-10-23 03:05:21,149 - INFO - Epoch 150/200
+2025-10-23 03:05:28,009 - INFO - Training loss: 1.2260396047677409
+2025-10-23 03:09:12,405 - INFO - Validation metrics: {'MHR@5': 0.035420340975896525, 'MNDCG@5': 0.023373536055616807, 'MHR@10': 0.05112250146972371, 'MNDCG@10': 0.028437265140183778, 'SHR@5': 0.03425113171571946, 'SNDCG@5': 0.022934054893256662, 'SHR@10': 0.04907781012218491, 'SNDCG@10': 0.027755834767306666}
+2025-10-23 03:09:12,405 - INFO - No improvement this epoch. Early stop counter: 15
+2025-10-23 03:09:12,405 - INFO - Epoch 151/200
+2025-10-23 03:09:19,434 - INFO - Training loss: 1.2223061995799316
+2025-10-23 03:13:06,553 - INFO - Validation metrics: {'MHR@5': 0.03434376837154618, 'MNDCG@5': 0.022745484880441025, 'MHR@10': 0.0516203703703704, 'MNDCG@10': 0.02837163386888713, 'SHR@5': 0.03331592325116268, 'SNDCG@5': 0.022225149578426775, 'SHR@10': 0.04938213302111065, 'SNDCG@10': 0.027494666983429037}
+2025-10-23 03:13:06,553 - INFO - No improvement this epoch. Early stop counter: 16
+2025-10-23 03:13:06,553 - INFO - Epoch 152/200
+2025-10-23 03:13:13,695 - INFO - Training loss: 1.2187898871618943
+2025-10-23 03:16:50,750 - INFO - Validation metrics: {'MHR@5': 0.033798133450911226, 'MNDCG@5': 0.022007311655397214, 'MHR@10': 0.04980342445620226, 'MNDCG@10': 0.02716184309936601, 'SHR@5': 0.033017049399705234, 'SNDCG@5': 0.02157341844477948, 'SHR@10': 0.04764276247693174, 'SNDCG@10': 0.026311991529718453}
+2025-10-23 03:16:50,750 - INFO - No improvement this epoch. Early stop counter: 17
+2025-10-23 03:16:50,750 - INFO - Epoch 153/200
+2025-10-23 03:16:57,696 - INFO - Training loss: 1.2124618751376701
+2025-10-23 03:20:46,955 - INFO - Validation metrics: {'MHR@5': 0.03397450029394475, 'MNDCG@5': 0.02207072318885197, 'MHR@10': 0.051122501469723726, 'MNDCG@10': 0.02758912003092303, 'SHR@5': 0.03275348941594188, 'SNDCG@5': 0.021425132835813918, 'SHR@10': 0.04902541218034726, 'SNDCG@10': 0.026696234629271568}
+2025-10-23 03:20:46,955 - INFO - No improvement this epoch. Early stop counter: 18
+2025-10-23 03:20:46,955 - INFO - Epoch 154/200
+2025-10-23 03:20:53,780 - INFO - Training loss: 1.209407397488642
+2025-10-23 03:24:46,485 - INFO - Validation metrics: {'MHR@5': 0.034569738389182834, 'MNDCG@5': 0.022613447563232938, 'MHR@10': 0.05325911228689006, 'MNDCG@10': 0.0286472687682522, 'SHR@5': 0.033235171655233445, 'SNDCG@5': 0.021940112914883052, 'SHR@10': 0.050958616870059606, 'SNDCG@10': 0.027675007834314425}
+2025-10-23 03:24:46,485 - INFO - No improvement this epoch. Early stop counter: 19
+2025-10-23 03:24:46,485 - INFO - Epoch 155/200
+2025-10-23 03:24:53,313 - INFO - Training loss: 1.203877927870724
+2025-10-23 03:28:36,843 - INFO - Validation metrics: {'MHR@5': 0.03421516754850089, 'MNDCG@5': 0.022561018985812354, 'MHR@10': 0.05239197530864198, 'MNDCG@10': 0.028440539356202877, 'SHR@5': 0.033069891065535456, 'SNDCG@5': 0.022093364820260447, 'SHR@10': 0.049743123757430056, 'SNDCG@10': 0.027558806115245298}
+2025-10-23 03:28:36,843 - INFO - No improvement this epoch. Early stop counter: 20
+2025-10-23 03:28:36,843 - INFO - Early stopping triggered.
+2025-10-23 03:28:36,896 - INFO - Final best model saved to ./ckpt/tiger_3.pth

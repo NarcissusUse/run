@@ -1,0 +1,53 @@
+2025-10-16 11:15:33,649 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 50, 'target_len': 5, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/debug.log', 'seed': 2025, 'save_path': './ckpt/tiger.pth', 'early_stop': 10, 'topk_list': [5, 10, 20], 'beam_size': 1}
+2025-10-16 11:15:35,983 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-16 11:15:46,777 - INFO - Epoch 1/200
+2025-10-16 11:16:17,312 - INFO - Training loss: 5.494508816271412
+2025-10-16 11:23:37,113 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 50, 'target_len': 5, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/debug.log', 'seed': 2025, 'save_path': './ckpt/tiger.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 1}
+2025-10-16 11:23:38,917 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-16 11:23:42,056 - INFO - Epoch 1/200
+2025-10-16 11:23:53,339 - INFO - Training loss: 5.494508816271412
+2025-10-16 11:24:11,130 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'MHR@10': 0.0, 'MHR@20': 0.0, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:24:11,130 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'MNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 4.795777161916097}
+2025-10-16 11:24:11,130 - INFO - No improvement in NDCG@20. Early stop counter: 1
+2025-10-16 11:24:11,130 - INFO - Epoch 2/200
+2025-10-16 11:24:22,357 - INFO - Training loss: 4.541458777018955
+2025-10-16 11:24:40,106 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0, 'MHR@10': 0.0, 'MHR@20': 0.0, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:24:40,106 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0, 'MNDCG@10': 0.0, 'MNDCG@20': 0.0, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 4.2599304630642845}
+2025-10-16 11:24:40,106 - INFO - No improvement in NDCG@20. Early stop counter: 2
+2025-10-16 11:24:40,106 - INFO - Epoch 3/200
+2025-10-16 11:24:51,355 - INFO - Training loss: 4.131494692393711
+2025-10-16 11:25:09,190 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0005952381129775728, 'MHR@10': 0.0005952381129775728, 'MHR@20': 0.0005952381129775728, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:25:09,190 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0005952381129775728, 'MNDCG@10': 0.0005952381129775728, 'MNDCG@20': 0.0005952381129775728, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 4.039868593215942}
+2025-10-16 11:25:26,994 - INFO - Best MNDCG@20: 0.0005952381129775728
+2025-10-16 11:25:26,994 - INFO - Test Dataset Recalls: {'MHR@5': 0.00019841270432585762, 'MHR@10': 0.00019841270432585762, 'MHR@20': 0.00019841270432585762, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:25:26,994 - INFO - Test Dataset NDCGs: {'MNDCG@5': 0.00019841270432585762, 'MNDCG@10': 0.00019841270432585762, 'MNDCG@20': 0.00019841270432585762, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 4.264972436995733}
+2025-10-16 11:25:27,034 - INFO - Best model saved to ./ckpt/tiger.pth
+2025-10-16 11:25:27,034 - INFO - Epoch 4/200
+2025-10-16 11:25:38,394 - INFO - Training loss: 3.900363284714368
+2025-10-16 11:25:56,199 - INFO - Validation Dataset Recalls: {'MHR@5': 0.0005952381129775728, 'MHR@10': 0.0005952381129775728, 'MHR@20': 0.0005952381129775728, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:25:56,199 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.0005952381129775728, 'MNDCG@10': 0.0005952381129775728, 'MNDCG@20': 0.0005952381129775728, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 3.899276608512515}
+2025-10-16 11:25:56,199 - INFO - No improvement in NDCG@20. Early stop counter: 1
+2025-10-16 11:25:56,199 - INFO - Epoch 5/200
+2025-10-16 11:26:07,452 - INFO - Training loss: 3.7328203284010595
+2025-10-16 11:26:25,292 - INFO - Validation Dataset Recalls: {'MHR@5': 0.000992063521629288, 'MHR@10': 0.000992063521629288, 'MHR@20': 0.000992063521629288, 'SHR@5': 0.0, 'SHR@10': 0.0, 'SHR@20': 0.0}
+2025-10-16 11:26:25,292 - INFO - Validation Dataset NDCGs: {'MNDCG@5': 0.000992063521629288, 'MNDCG@10': 0.000992063521629288, 'MNDCG@20': 0.000992063521629288, 'SNDCG@5': 0.0, 'SNDCG@10': 0.0, 'SNDCG@20': 0.0, 'Seq-NLL': 3.784074590319679}
+2025-10-16 12:46:31,180 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 50, 'target_len': 5, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/debug.log', 'seed': 2025, 'save_path': './ckpt/tiger.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 1}
+2025-10-16 12:46:33,492 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-16 12:46:36,848 - INFO - Epoch 1/200
+2025-10-16 12:46:54,818 - INFO - Training loss: 5.494508816271412
+2025-10-16 13:15:56,957 - INFO - Configuration: {'batch_size': 256, 'infer_size': 96, 'num_epochs': 200, 'lr': 0.0001, 'device': 'cuda:2', 'num_layers': 4, 'num_decoder_layers': 4, 'd_model': 128, 'd_ff': 1024, 'num_heads': 6, 'd_kv': 64, 'dropout_rate': 0.1, 'vocab_size': 1025, 'pad_token_id': 0, 'eos_token_id': 0, 'feed_forward_proj': 'relu', 'max_len': 50, 'target_len': 5, 'code_len': 4, 'dataset_path': '../data/Beauty', 'code_path': '../data/Beauty/Beauty_t5_rqvae.npy', 'mode': 'train', 'log_path': './logs/debug.log', 'seed': 2025, 'save_path': './ckpt/tiger.pth', 'early_stop': 20, 'topk_list': [5, 10, 20], 'beam_size': 1}
+2025-10-16 13:15:59,697 - INFO - #Embedding parameters: 131200
+#Non-embedding parameters: 4459648
+#Total trainable parameters: 4590848
+
+2025-10-16 13:16:06,902 - INFO - Epoch 1/200
+2025-10-16 13:16:25,498 - INFO - Training loss: 5.494508816271412

@@ -1,0 +1,47 @@
+# TIGER 实验配置 - ML-1M数据集 + RKMeans编码
+
+experiment:
+  name: "ml1m_rkmeans"
+  seed: 2025
+  device: "cuda:3"
+
+data:
+  dataset_path: "../data/ml-1m"
+  train_file: "train_10.parquet"
+  valid_file: "valid_10.parquet"
+  test_file: "test_10.parquet"
+  code_path: "../data/ml-1m/ml-1m_rkmeans.npy"
+  max_len: 20
+  target_len: 10
+
+model:
+  num_layers: 4
+  num_decoder_layers: 4
+  d_model: 128
+  d_ff: 1024
+  num_heads: 6
+  d_kv: 64
+  dropout_rate: 0.1
+  vocab_size: 1025
+  pad_token_id: 0
+  eos_token_id: 0
+  feed_forward_proj: "relu"
+
+training:
+  num_epochs: 350
+  batch_size: 256
+  lr: 0.0001
+  early_stop: 20
+  test_interval: 3
+  warm_up_epochs: 12  # 前N个epoch只训练不评估，加速训练
+
+inference:
+  infer_size: 128
+  beam_size: 40
+  topk_list: [5, 10, 20]
+  use_filter: false  # 是否过滤无法映射的语义ID序列
+
+output:
+  log_path: "./logs/tiger_ml-1m_rkmeans_no_filter.log"
+  save_path: "./ckpt/tiger_ml-1m_rkmeans_no_filter.pth"
+
